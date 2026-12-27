@@ -1,23 +1,23 @@
 {
- "generated_at_utc": "2026-12-27T14:20:35Z",
+ "generated_at_utc": "2026-12-27T14:54:51Z",
  "today_riyadh": "2026-12-27",
- "source_generated_at_utc": "2026-12-27T14:20:10Z",
+ "source_generated_at_utc": "2026-12-27T14:54:32Z",
  "analysis_mode": "rules",
  "model": null,
  "days_window": 7,
- "dropped": 3572,
+ "dropped": 3584,
  "stats": {
   "input": 400,
-  "new_items": 159,
-  "already_known": 138,
-  "archive_total": 3769,
-  "expired": 171,
+  "new_items": 32,
+  "already_known": 273,
+  "archive_total": 3789,
+  "expired": 12,
   "kept": 300,
-  "dropped_irrelevant": 103,
-  "dropped_cap": 3469,
+  "dropped_irrelevant": 95,
+  "dropped_cap": 3489,
   "by_market": {
-   "sa": 143,
-   "macro": 41,
+   "sa": 141,
+   "macro": 43,
    "us": 100,
    "other": 16
   },
@@ -29,7 +29,7 @@
    "2026-12-23": 10
   },
   "llm_items": 0,
-  "fetch_dropped": 1663
+  "fetch_dropped": 1689
  },
  "sectors": {
   "energy": "الطاقة",
@@ -88,6 +88,182 @@
   }
  ],
  "items": [
+  {
+   "title": "98.7% من استثمارات السعوديين الخارجية في الأسهم الأمريكية - مانكيش نت",
+   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPNzc4R0R6QWw4V0tHbWRuc21UXzBocTZiQ0lvS09ENG0wWTYxbEtEU1BiQmhxWms0ZElva3dDTjdzVlpzQXdUUUwzTEhwMWcxTTNNRXh0empTYXJfbHNMYVJOVVVjSFQ3bXRaX1U0aWNPT2E2SGVLM192MTJQSEx6Rm9kS3NLSjVCSjZ5N1JRbjVZZU92dmlnYUdMQkc5Y3BqYzlqeGRYM282OEZadmp3ZlphOExNOHdOSGZsSTcybm5WaXItV2E2THFyUnRrNTAwUi1ZNU1hYTJKQXdRZFE3dWprYzJITXllX0JDZHZ5Uk5IUzdSWXFMTEptaVRoNHY0eUx4c0xiNmhhZTRSM0Q2U1JXSkNucDJtaGxxeF9wUW5rNHRvY1JoQnQ4NkF4T21STjVqSF9KNzZEWjltWEE?oc=5",
+   "source": "مانكيش نت (عبر Google News – السوق السعودية)",
+   "published_utc": "2026-12-27T14:38:54Z",
+   "published_riyadh": "2026-12-27 17:38:54",
+   "precision": "second",
+   "fetched_at_utc": "2026-12-27T14:54:32Z",
+   "lang": "ar",
+   "priority": 1,
+   "relevance": 1.0,
+   "raw_published": "Sun, 27 Dec 2026 14:38:54 GMT",
+   "id": "cecca92e1eee",
+   "market": "sa",
+   "signal": "mix",
+   "tickers": [],
+   "beneficiary": {
+    "name": "—",
+    "why": "لا يوجد مستفيد واضح"
+   },
+   "hurt": {
+    "name": "—",
+    "why": "لا يوجد متضرر واضح"
+   },
+   "impact": {
+    "energy": 0,
+    "banks": 0,
+    "petrochem": 0,
+    "insurance": 0,
+    "transport": 0,
+    "realestate": 0,
+    "cement": 0,
+    "tech": 0,
+    "smallcaps": 0,
+    "telecom": 0,
+    "health": 0,
+    "retail": 0,
+    "food": 0,
+    "utilities": 0,
+    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
+   },
+   "impact_market": "sa",
+   "cf": 1,
+   "rules": [],
+   "analysis": "rules",
+   "fundamental": {
+    "scope": {
+     "value": "macro",
+     "label_ar": "كلّي",
+     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
+    },
+    "credibility": {
+     "tier": "C",
+     "kind": "خبر",
+     "label_ar": "مصدر غير مصنّف · خبر",
+     "note_ar": "مصدر غير مصنّف أو مجمّع فقط، ويُستحسن التثبت من الأصل، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
+    },
+    "expectations": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
+    },
+    "horizon": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
+    },
+    "financials": {
+     "lines": [],
+     "label_ar": "لم يُحدَّد بند مالي آليًا",
+     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
+    },
+    "sentiment": {
+     "value": "calm",
+     "label_ar": "هادئ",
+     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
+    }
+   },
+   "fundamental_origin": "rules",
+   "first_seen_utc": "2026-12-27T14:54:51Z",
+   "brief_ar": "خبر من مانكيش نت (عبر Google News – السوق السعودية) بتاريخ الأحد 27 ديسمبر يخص السوق السعودية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
+   "brief_origin": "template",
+   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
+   "day_local": "2026-12-27",
+   "age_hours": 0.3,
+   "is_today": true
+  },
+  {
+   "title": "درب السعودية يستحوذ على ربع كميات التداول وسيولة تاسي تهبط - صحيفة الوطن",
+   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQN1JVenpOSTFLbHE2WWNLRktFS294MGpUblNnLVJrZlcwNFpOb1U0emJxU3lnOFY4VHV1aVRiN3JOaUUtQ0NSN0h6NFh1TW4zOTRtWFRVeDUxakU3U2s1S2VvV0V1NmJGdEtyay1fRVNpTE5LdzJhYWVpWkNyR2I3c1NwcTlWcENZRUhrWWpxNy1nNTNubDcxR2F6ODZORnpBSHV0UXB6dlFiY3UtS282M0dBcWtwbnc0UnA0LUhBMDN1eVdDRVY2Q1BrblRocjE2cjN0elFSWU95RnlOdENldlZoTlhWbXBqbkQ4dlYyNXlpX3pzSmstVEJvd1I3R0QtQUJXQ0tpVnJ2d1RkQTBzRkNUZS1MbkFXRExPZWp1ZlA3T3IydkNHMnRfTllIU2drb0Yya2FuaG5XT0lIM2c?oc=5",
+   "source": "صحيفة الوطن (عبر Google News – تداول/تاسي)",
+   "published_utc": "2026-12-27T14:31:54Z",
+   "published_riyadh": "2026-12-27 17:31:54",
+   "precision": "second",
+   "fetched_at_utc": "2026-12-27T14:54:32Z",
+   "lang": "ar",
+   "priority": 1,
+   "relevance": 0.7,
+   "raw_published": "Sun, 27 Dec 2026 14:31:54 GMT",
+   "id": "dc520bab82ff",
+   "market": "sa",
+   "signal": "mix",
+   "tickers": [],
+   "beneficiary": {
+    "name": "—",
+    "why": "لا يوجد مستفيد واضح"
+   },
+   "hurt": {
+    "name": "—",
+    "why": "لا يوجد متضرر واضح"
+   },
+   "impact": {
+    "energy": 0,
+    "banks": 0,
+    "petrochem": 0,
+    "insurance": 0,
+    "transport": 0,
+    "realestate": 0,
+    "cement": 0,
+    "tech": 0,
+    "smallcaps": 0,
+    "telecom": 0,
+    "health": 0,
+    "retail": 0,
+    "food": 0,
+    "utilities": 0,
+    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
+   },
+   "impact_market": "sa",
+   "cf": 1,
+   "rules": [],
+   "analysis": "rules",
+   "fundamental": {
+    "scope": {
+     "value": "macro",
+     "label_ar": "كلّي",
+     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
+    },
+    "credibility": {
+     "tier": "C",
+     "kind": "خبر",
+     "label_ar": "مصدر غير مصنّف · خبر",
+     "note_ar": "مصدر غير مصنّف أو مجمّع فقط، ويُستحسن التثبت من الأصل، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
+    },
+    "expectations": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
+    },
+    "horizon": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
+    },
+    "financials": {
+     "lines": [
+      "cashflow"
+     ],
+     "label_ar": "التدفق النقدي",
+     "note_ar": "التوزيعات وبرامج الأسهم والسيولة تمس التدفق النقدي مباشرة."
+    },
+    "sentiment": {
+     "value": "calm",
+     "label_ar": "هادئ",
+     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
+    }
+   },
+   "fundamental_origin": "rules",
+   "first_seen_utc": "2026-12-27T14:54:51Z",
+   "brief_ar": "خبر من صحيفة الوطن (عبر Google News – تداول/تاسي) بتاريخ الأحد 27 ديسمبر يخص السوق السعودية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
+   "brief_origin": "template",
+   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
+   "day_local": "2026-12-27",
+   "age_hours": 0.4,
+   "is_today": true
+  },
   {
    "title": "السعودية تترأس لجنة \"التقييم\" في صندوق النقد الدولي - الاقتصادية",
    "link": "https://news.google.com/rss/articles/CBMiqAZBVV95cUxNbHNqVWpsRlF6dENxM1hoaDFfZlhpVWlkVHZpM3lXTFQ0c1MxMVhfRlFVamtQYWxtM2dHaWY5T01fdElJU0owbGJtWGlzb2VqYlh4MTdDS2w3dXozY3p5d1pNMTJIU2VsU2FWRWNUVXdEbXRYSEZQYl81WGp6eDdwLW1tZGwwbUM4Y1BiVTAxY1lKX2xURVdrXzZhR0FsNzZmeWg2YldSZzhSSnFkZUlKakdrZjNiTE9DUGREVFVSZHBzM2pUbW5LUUluOEVCaXZScWJnUkE5OUhyVDdmd3l4REMwTlVRZWdRYk15bko3UkFUMl9kRDJfc1RlMEVBNHhVZXNBYnIzVmx1c3Y5cUpBY2w2bHNkLXpzV0o5WndYMVR5bXY3RHU0T2swTzdZMmNCTllHb3c4cGpZckptdEFVbklJTGdaTFpMVDlIVS1XTHR2TWFyaEhfS2ZSS0VFa0NHUkFYU3ZnQ1NjSmViOGQ1QjZ5a0Vyb0dyZFJ1X201NVJ5T0dNQlVmdmlBODlqR1ZoUjR4Yjg5SjM2N3BrNDNURkRRYUgtQ1VhQWpweDVQYUpubmpDTnplRDl6alBwTDJza2FWSXctSHVQYXlxbFhHMVVLNlhvQWlFNWVxTmFVRjMyQmVyWWhKd2xsSWpYYWhHSGhyQTZvUjlDOXZ0Ykp6eVBJUV8tRDRXLVZ1WmRLS1Q1Yk9reVNrSS1wZWowMnhDanhsT2dhdkxvM3NCVnNzUGM4ZVRjcmVIMTRfcTRyaEN3Sm5uRk8yTXVkalNDcGJWQVZha3JyeXRBVFJEWUswejFFZG1fWF85M000NnpMLU5pbk40bGJ5ZFQyaV9EUUFzUjlwaXZIaVk5X1ZiUFVXd2U5cnBCSXN5T1k1TDdmTnJFdkc4Um1fMGE3VDhJRmk4QjdkQ2o0N0V6T1lPQ01zSHFnS2J3QnhiYzdoTGRhckk1cEpCMnd3SHgzaEYyeGdLZkFHQTB0R3ozYXp5bkRHVndKa3ZNQmRyWUlIWnFFLVJ2R2tHUjFoeG1fNVRBREVYNDE2QXJEbl9oZzR3UjByVUM5OS1zd2pN?oc=5",
@@ -174,7 +350,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.1,
+   "age_hours": 0.6,
    "is_today": true
   },
   {
@@ -261,7 +437,183 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.1,
+   "age_hours": 0.7,
+   "is_today": true
+  },
+  {
+   "title": "Closing Bell: Saudi main index slips 0.66% to 9,765",
+   "link": "https://www.arabnews.com/business/closing-bell-saudi-main-index-slips-066-to-9765-3017937",
+   "source": "Arab News – Business",
+   "published_utc": "2026-12-27T14:12:03Z",
+   "published_riyadh": "2026-12-27 17:12:03",
+   "precision": "second",
+   "fetched_at_utc": "2026-12-27T14:54:32Z",
+   "lang": "en",
+   "priority": 1,
+   "relevance": 1.0,
+   "raw_published": "Sun, 27 Dec 2026 14:12:03 GMT",
+   "id": "18fd4e41aa16",
+   "market": "sa",
+   "signal": "pos",
+   "tickers": [],
+   "beneficiary": {
+    "name": "الطاقة",
+    "why": "أعلى أثر إيجابي بحسب القواعد"
+   },
+   "hurt": {
+    "name": "—",
+    "why": "لا يوجد متضرر واضح"
+   },
+   "impact": {
+    "energy": 1,
+    "banks": 1,
+    "petrochem": 1,
+    "insurance": 0,
+    "transport": 0,
+    "realestate": 0,
+    "cement": 0,
+    "tech": 0,
+    "smallcaps": 0,
+    "telecom": 1,
+    "health": 0,
+    "retail": 0,
+    "food": 0,
+    "utilities": 0,
+    "why": "التدفقات الأجنبية تتركز في الأسهم القيادية ذات الوزن الكبير بالمؤشر"
+   },
+   "impact_market": "sa",
+   "cf": 2,
+   "rules": [
+    "foreign_inflows"
+   ],
+   "analysis": "rules",
+   "fundamental": {
+    "scope": {
+     "value": "macro",
+     "label_ar": "كلّي",
+     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
+    },
+    "credibility": {
+     "tier": "B",
+     "kind": "خبر",
+     "label_ar": "وكالة موثوقة · خبر",
+     "note_ar": "وكالة أو صحيفة اقتصادية موثوقة تنقل الخبر، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
+    },
+    "expectations": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
+    },
+    "horizon": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
+    },
+    "financials": {
+     "lines": [],
+     "label_ar": "لم يُحدَّد بند مالي آليًا",
+     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
+    },
+    "sentiment": {
+     "value": "calm",
+     "label_ar": "هادئ",
+     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
+    }
+   },
+   "fundamental_origin": "rules",
+   "first_seen_utc": "2026-12-27T14:54:51Z",
+   "brief_ar": "خبر من Arab News – Business بتاريخ الأحد 27 ديسمبر يتعلق بـقطاعات الطاقة، البنوك، البتروكيماويات ضمن السوق السعودية. التصنيف الآلي للإشارة: إيجابي على الأرجح (درجة الثقة 2 من 3). قد يستفيد: الطاقة.",
+   "brief_origin": "template",
+   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
+   "day_local": "2026-12-27",
+   "age_hours": 0.7,
+   "is_today": true
+  },
+  {
+   "title": "Saudi Arabia’s Alrashed chosen chair of IMF Evaluation Committee",
+   "link": "https://saudigazette.com.sa/article/667249/saudi-arabia/saudi-arabias-alrashed-chosen-chair-of-imf-evaluation-committee",
+   "source": "Saudi Gazette – Business",
+   "published_utc": "2026-12-27T14:11:16Z",
+   "published_riyadh": "2026-12-27 17:11:16",
+   "precision": "second",
+   "fetched_at_utc": "2026-12-27T14:54:32Z",
+   "lang": "en",
+   "priority": 1,
+   "relevance": 0.4,
+   "raw_published": "Sun, 27 Dec 2026 17:11:16 +0300",
+   "id": "dd812a61952a",
+   "market": "sa",
+   "signal": "mix",
+   "tickers": [],
+   "beneficiary": {
+    "name": "—",
+    "why": "لا يوجد مستفيد واضح"
+   },
+   "hurt": {
+    "name": "—",
+    "why": "لا يوجد متضرر واضح"
+   },
+   "impact": {
+    "energy": 0,
+    "banks": 0,
+    "petrochem": 0,
+    "insurance": 0,
+    "transport": 0,
+    "realestate": 0,
+    "cement": 0,
+    "tech": 0,
+    "smallcaps": 0,
+    "telecom": 0,
+    "health": 0,
+    "retail": 0,
+    "food": 0,
+    "utilities": 0,
+    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
+   },
+   "impact_market": "sa",
+   "cf": 1,
+   "rules": [],
+   "analysis": "rules",
+   "fundamental": {
+    "scope": {
+     "value": "micro",
+     "label_ar": "خاص بالشركة",
+     "note_ar": "خبر يخص شركة بعينها: أرباح أو إدارة أو استحواذ أو عقود."
+    },
+    "credibility": {
+     "tier": "C",
+     "kind": "خبر",
+     "label_ar": "مصدر غير مصنّف · خبر",
+     "note_ar": "مصدر غير مصنّف أو مجمّع فقط، ويُستحسن التثبت من الأصل، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
+    },
+    "expectations": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
+    },
+    "horizon": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
+    },
+    "financials": {
+     "lines": [],
+     "label_ar": "لم يُحدَّد بند مالي آليًا",
+     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
+    },
+    "sentiment": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لم تُرصد مفردات كافية لتقدير المزاج آليًا."
+    }
+   },
+   "fundamental_origin": "rules",
+   "first_seen_utc": "2026-12-27T14:54:51Z",
+   "brief_ar": "خبر من Saudi Gazette – Business بتاريخ الأحد 27 ديسمبر يخص السوق السعودية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
+   "brief_origin": "template",
+   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
+   "day_local": "2026-12-27",
+   "age_hours": 0.7,
    "is_today": true
   },
   {
@@ -356,7 +708,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.4,
+   "age_hours": 1.0,
    "is_today": true
   },
   {
@@ -452,7 +804,107 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.5,
+   "age_hours": 1.0,
+   "is_today": true
+  },
+  {
+   "title": "stc group expands regional operations through acquisition of Jordan’s Umniah Telecommunications Company",
+   "link": "https://www.arabnews.com/corporate-and-sponsored-content/stc-group-expands-regional-operations-through-acquisition-of-jordans-umniah-telecommunications-company-3017941",
+   "source": "Arab News – Business",
+   "published_utc": "2026-12-27T13:52:27Z",
+   "published_riyadh": "2026-12-27 16:52:27",
+   "precision": "second",
+   "fetched_at_utc": "2026-12-27T14:54:32Z",
+   "lang": "en",
+   "priority": 1,
+   "relevance": 0.55,
+   "raw_published": "Sun, 27 Dec 2026 13:52:27 GMT",
+   "id": "451a01bba5e4",
+   "market": "sa",
+   "signal": "pos",
+   "tickers": [
+    {
+     "code": "7010",
+     "name_ar": "إس تي سي",
+     "market": "sa"
+    }
+   ],
+   "beneficiary": {
+    "name": "إس تي سي (7010)",
+    "why": "صفقات الاستحواذ والاندماج تعيد تسعير الأصول وتخلق تكاملاً"
+   },
+   "hurt": {
+    "name": "—",
+    "why": "لا يوجد متضرر واضح"
+   },
+   "impact": {
+    "energy": 0,
+    "banks": 0,
+    "petrochem": 0,
+    "insurance": 0,
+    "transport": 0,
+    "realestate": 1,
+    "cement": 1,
+    "tech": 1,
+    "smallcaps": 0,
+    "telecom": 3,
+    "health": 0,
+    "retail": 0,
+    "food": 0,
+    "utilities": 0,
+    "why": "صفقات الاستحواذ والاندماج تعيد تسعير الأصول وتخلق تكاملاً · المشاريع الكبرى والبنية التحتية تدعم الطلب على الأسمنت ومواد البناء · الاستثمار في التقنية والذكاء الاصطناعي يدعم شركات التقنية والاتصالات"
+   },
+   "impact_market": "sa",
+   "cf": 3,
+   "rules": [
+    "acquisition",
+    "cement_sector",
+    "tech_sector",
+    "telecom_sector"
+   ],
+   "analysis": "rules",
+   "fundamental": {
+    "scope": {
+     "value": "micro",
+     "label_ar": "خاص بالشركة",
+     "note_ar": "خبر يخص شركة بعينها: أرباح أو إدارة أو استحواذ أو عقود."
+    },
+    "credibility": {
+     "tier": "B",
+     "kind": "خبر",
+     "label_ar": "وكالة موثوقة · خبر",
+     "note_ar": "وكالة أو صحيفة اقتصادية موثوقة تنقل الخبر، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
+    },
+    "expectations": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
+    },
+    "horizon": {
+     "value": "structural",
+     "label_ar": "تغيير هيكلي",
+     "note_ar": "حدث من هذا النوع (استحواذ، تشريع، تقنية بديلة، منافس جديد) قد يغيّر نموذج العمل أو هيكل السوق بشكل دائم."
+    },
+    "financials": {
+     "lines": [
+      "capex"
+     ],
+     "label_ar": "الإنفاق الرأسمالي",
+     "note_ar": "التوسعات والمشاريع الجديدة ترفع الإنفاق الرأسمالي قبل أن تظهر عوائدها."
+    },
+    "sentiment": {
+     "value": "calm",
+     "label_ar": "هادئ",
+     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
+    }
+   },
+   "fundamental_origin": "rules",
+   "first_seen_utc": "2026-12-27T14:54:51Z",
+   "brief_ar": "خبر من Arab News – Business بتاريخ الأحد 27 ديسمبر يتعلق بـشركة إس تي سي (7010) ضمن السوق السعودية. التصنيف الآلي للإشارة: إيجابي على الأرجح (درجة الثقة 3 من 3). قد يستفيد: إس تي سي (7010).",
+   "brief_origin": "template",
+   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
+   "day_local": "2026-12-27",
+   "age_hours": 1.0,
    "is_today": true
   },
   {
@@ -539,7 +991,96 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.5,
+   "age_hours": 1.1,
+   "is_today": true
+  },
+  {
+   "title": "Jeddah’s gold show targets investors, traders",
+   "link": "https://www.arabnews.com/saudi-arabia/jeddahs-gold-show-targets-investors-traders-3017932",
+   "source": "Arab News – Business",
+   "published_utc": "2026-12-27T13:51:48Z",
+   "published_riyadh": "2026-12-27 16:51:48",
+   "precision": "second",
+   "fetched_at_utc": "2026-12-27T14:54:32Z",
+   "lang": "en",
+   "priority": 1,
+   "relevance": 0.55,
+   "raw_published": "Sun, 27 Dec 2026 13:51:48 GMT",
+   "id": "4e2980409218",
+   "market": "sa",
+   "signal": "mix",
+   "tickers": [],
+   "beneficiary": {
+    "name": "—",
+    "why": "لا يوجد مستفيد واضح"
+   },
+   "hurt": {
+    "name": "—",
+    "why": "لا يوجد متضرر واضح"
+   },
+   "impact": {
+    "energy": 0,
+    "banks": 0,
+    "petrochem": 0,
+    "insurance": 0,
+    "transport": 0,
+    "realestate": 0,
+    "cement": 0,
+    "tech": 0,
+    "smallcaps": 0,
+    "telecom": 0,
+    "health": 0,
+    "retail": 0,
+    "food": 0,
+    "utilities": 0,
+    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
+   },
+   "impact_market": "sa",
+   "cf": 1,
+   "rules": [],
+   "analysis": "rules",
+   "fundamental": {
+    "scope": {
+     "value": "macro",
+     "label_ar": "كلّي",
+     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
+    },
+    "credibility": {
+     "tier": "B",
+     "kind": "خبر",
+     "label_ar": "وكالة موثوقة · خبر",
+     "note_ar": "وكالة أو صحيفة اقتصادية موثوقة تنقل الخبر، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
+    },
+    "expectations": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
+    },
+    "horizon": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
+    },
+    "financials": {
+     "lines": [
+      "tax"
+     ],
+     "label_ar": "الضرائب",
+     "note_ar": "ضريبة أو رسم جديد ينعكس مباشرة على صافي الربح."
+    },
+    "sentiment": {
+     "value": "calm",
+     "label_ar": "هادئ",
+     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
+    }
+   },
+   "fundamental_origin": "rules",
+   "first_seen_utc": "2026-12-27T14:54:51Z",
+   "brief_ar": "خبر من Arab News – Business بتاريخ الأحد 27 ديسمبر يخص السوق السعودية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
+   "brief_origin": "template",
+   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
+   "day_local": "2026-12-27",
+   "age_hours": 1.1,
    "is_today": true
   },
   {
@@ -628,7 +1169,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.5,
+   "age_hours": 1.1,
    "is_today": true
   },
   {
@@ -723,7 +1264,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.6,
+   "age_hours": 1.2,
    "is_today": true
   },
   {
@@ -812,7 +1353,98 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.7,
+   "age_hours": 1.3,
+   "is_today": true
+  },
+  {
+   "title": "\"تاسي\" يغلق منخفضًا عند مستوى (9765) نقطة - جريدة المدينة - صحيفة المدينة",
+   "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNY3V1WU1hSlhDVzRJX3lsSWVrbzdyMGw4NWtZZUFNdlNVTUlfeHJ2dkg0NTBueTNYUzR3SGFYZXZvTmZrWll3WGsyTHI4RmNvSUpCZzJEMnJzeVZTZWFTU3hCV18zRzFIOTVhLWloaFExTjBWMl91bi1GX0g0NlJRb0JBaVg2NTlXeVV3MmduX2g0S1hOQThNN3Y0NGlSQUd0bTN5Vzg3a0drZHBuREZza3RzSEJCNEJuRkJyeG1IZ2dHejZzbmd6a2djNjlRTmlDZDkxdEtPdWFyMkk1d2hVNHpXSUtwcFdkWXNNVjd6d1JROFl4TEpVMFFhNERvcVFPVFA5Nm5pbmw1YkRCd2p0Y2NVTXl4d1lTclZDMV9seEhZby14Y3h2T3BsYkpKOU1GanJSdTFFWUhUVWFWQ0M1Rkg0OW1uOUdTVXp2RE5NeHRrVmVnTFFoSTBQVWtoLTBWU3hz0gFXQVVfeXFMT2FyckNQTjBFV0NZNGNMbElwYTVjalRHVXRUQTNaU0FrMFNNT0hHOFRCSWRoNFgxQ19IbW1HQXVTNmxfNmp1dnlfUTRVRXItWHd4c0FfbUZN?oc=5",
+   "source": "جريدة المدينة - صحيفة المدينة (عبر Google News – تداول/تاسي)",
+   "published_utc": "2026-12-27T13:37:00Z",
+   "published_riyadh": "2026-12-27 16:37:00",
+   "precision": "second",
+   "fetched_at_utc": "2026-12-27T14:54:32Z",
+   "lang": "ar",
+   "priority": 1,
+   "relevance": 0.55,
+   "raw_published": "Sun, 27 Dec 2026 13:37:00 GMT",
+   "id": "a50461d863f8",
+   "market": "sa",
+   "signal": "neg",
+   "tickers": [],
+   "beneficiary": {
+    "name": "—",
+    "why": "لا يوجد مستفيد واضح"
+   },
+   "hurt": {
+    "name": "الشركات الصغيرة",
+    "why": "أكبر أثر سلبي بحسب القواعد"
+   },
+   "impact": {
+    "energy": -1,
+    "banks": -1,
+    "petrochem": 0,
+    "insurance": 0,
+    "transport": 0,
+    "realestate": 0,
+    "cement": 0,
+    "tech": 0,
+    "smallcaps": -2,
+    "telecom": 0,
+    "health": 0,
+    "retail": 0,
+    "food": 0,
+    "utilities": 0,
+    "why": "إغلاق سلبي للمؤشر يعكس ضغط تصريف وتراجع شهية المخاطرة"
+   },
+   "impact_market": "sa",
+   "cf": 2,
+   "rules": [
+    "market_down"
+   ],
+   "analysis": "rules",
+   "fundamental": {
+    "scope": {
+     "value": "macro",
+     "label_ar": "كلّي",
+     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
+    },
+    "credibility": {
+     "tier": "C",
+     "kind": "خبر",
+     "label_ar": "مصدر غير مصنّف · خبر",
+     "note_ar": "مصدر غير مصنّف أو مجمّع فقط، ويُستحسن التثبت من الأصل، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
+    },
+    "expectations": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
+    },
+    "horizon": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
+    },
+    "financials": {
+     "lines": [
+      "debt"
+     ],
+     "label_ar": "الديون",
+     "note_ar": "تغيّر الفائدة أو التمويل ينعكس على كلفة الديون وخدمة الدين."
+    },
+    "sentiment": {
+     "value": "calm",
+     "label_ar": "هادئ",
+     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
+    }
+   },
+   "fundamental_origin": "rules",
+   "first_seen_utc": "2026-12-27T14:54:51Z",
+   "brief_ar": "خبر من جريدة المدينة - صحيفة المدينة (عبر Google News – تداول/تاسي) بتاريخ الأحد 27 ديسمبر يتعلق بـقطاعات الشركات الصغيرة، الطاقة، البنوك ضمن السوق السعودية. التصنيف الآلي للإشارة: سلبي على الأرجح (درجة الثقة 2 من 3). قد يتأثر سلبًا: الشركات الصغيرة.",
+   "brief_origin": "template",
+   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
+   "day_local": "2026-12-27",
+   "age_hours": 1.3,
    "is_today": true
   },
   {
@@ -899,7 +1531,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.8,
+   "age_hours": 1.4,
    "is_today": true
   },
   {
@@ -994,7 +1626,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.0,
+   "age_hours": 1.5,
    "is_today": true
   },
   {
@@ -1089,7 +1721,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.0,
+   "age_hours": 1.5,
    "is_today": true
   },
   {
@@ -1178,7 +1810,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.2,
+   "age_hours": 1.7,
    "is_today": true
   },
   {
@@ -1269,7 +1901,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.2,
+   "age_hours": 1.8,
    "is_today": true
   },
   {
@@ -1356,7 +1988,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.3,
+   "age_hours": 1.9,
    "is_today": true
   },
   {
@@ -1445,7 +2077,94 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.3,
+   "age_hours": 1.9,
+   "is_today": true
+  },
+  {
+   "title": "TASI closes 0.7% lower; Nomu rises 0.6% - صحيفة مال",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DVnAtMU1HWnhkZS01amVSeEdVRzctbUdzQU93OUFUdFg2eTU1R25waVV2UWFIaUE2ZmQ3S0REQVI0a040a2hCODdvVXlrUmN6S3BmelJHc3B4QjAxdWlwSFlIcUowTkszYVJPWVM4cWlnMkxXbXIyQ20wSQ?oc=5",
+   "source": "صحيفة مال (عبر Google News – معال)",
+   "published_utc": "2026-12-27T13:03:08Z",
+   "published_riyadh": "2026-12-27 16:03:08",
+   "precision": "second",
+   "fetched_at_utc": "2026-12-27T14:54:32Z",
+   "lang": "en",
+   "priority": 1,
+   "relevance": 0.55,
+   "raw_published": "Sun, 27 Dec 2026 13:03:08 GMT",
+   "id": "dca923041015",
+   "market": "sa",
+   "signal": "mix",
+   "tickers": [],
+   "beneficiary": {
+    "name": "—",
+    "why": "لا يوجد مستفيد واضح"
+   },
+   "hurt": {
+    "name": "—",
+    "why": "لا يوجد متضرر واضح"
+   },
+   "impact": {
+    "energy": 0,
+    "banks": 0,
+    "petrochem": 0,
+    "insurance": 0,
+    "transport": 0,
+    "realestate": 0,
+    "cement": 0,
+    "tech": 0,
+    "smallcaps": 0,
+    "telecom": 0,
+    "health": 0,
+    "retail": 0,
+    "food": 0,
+    "utilities": 0,
+    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
+   },
+   "impact_market": "sa",
+   "cf": 1,
+   "rules": [],
+   "analysis": "rules",
+   "fundamental": {
+    "scope": {
+     "value": "macro",
+     "label_ar": "كلّي",
+     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
+    },
+    "credibility": {
+     "tier": "B",
+     "kind": "خبر",
+     "label_ar": "وكالة موثوقة · خبر",
+     "note_ar": "وكالة أو صحيفة اقتصادية موثوقة تنقل الخبر، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
+    },
+    "expectations": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
+    },
+    "horizon": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
+    },
+    "financials": {
+     "lines": [],
+     "label_ar": "لم يُحدَّد بند مالي آليًا",
+     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
+    },
+    "sentiment": {
+     "value": "calm",
+     "label_ar": "هادئ",
+     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
+    }
+   },
+   "fundamental_origin": "rules",
+   "first_seen_utc": "2026-12-27T14:54:51Z",
+   "brief_ar": "خبر من صحيفة مال (عبر Google News – معال) بتاريخ الأحد 27 ديسمبر يخص السوق السعودية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
+   "brief_origin": "template",
+   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
+   "day_local": "2026-12-27",
+   "age_hours": 1.9,
    "is_today": true
   },
   {
@@ -1540,7 +2259,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.3,
+   "age_hours": 1.9,
    "is_today": true
   },
   {
@@ -1633,7 +2352,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.4,
+   "age_hours": 1.9,
    "is_today": true
   },
   {
@@ -1728,7 +2447,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.4,
+   "age_hours": 1.9,
    "is_today": true
   },
   {
@@ -1815,7 +2534,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.4,
+   "age_hours": 1.9,
    "is_today": true
   },
   {
@@ -1904,7 +2623,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.4,
+   "age_hours": 2.0,
    "is_today": true
   },
   {
@@ -1997,7 +2716,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.5,
+   "age_hours": 2.0,
    "is_today": true
   },
   {
@@ -2087,7 +2806,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.6,
+   "age_hours": 2.2,
    "is_today": true
   },
   {
@@ -2174,7 +2893,96 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.6,
+   "age_hours": 2.2,
+   "is_today": true
+  },
+  {
+   "title": "SAIC Appoints Financial Advisor for Potential Acquisition of 19.38% Stake in Masar Alnumou Finance - صحيفة مال",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNVNHcFc2SzhUTnpHM2QwRmUtSWNyNGhWSGhVSmhTU1NYZFFyTnhxYmlNWUxaOWxYMGhmcXdpQ1FVanYxUXpoYXNQanNYWTEyTlExaFFuYWdqdkVveXpDcE1lLVBDWWQwZEd3TG1Td3owOUZuTmt6dFMydjNYdXlmSTU5RWpLbFlYcWZDTURRZVVPVmVBWnh3ZmJoZw?oc=5",
+   "source": "صحيفة مال (عبر Google News – معال)",
+   "published_utc": "2026-12-27T12:44:54Z",
+   "published_riyadh": "2026-12-27 15:44:54",
+   "precision": "second",
+   "fetched_at_utc": "2026-12-27T14:54:32Z",
+   "lang": "en",
+   "priority": 1,
+   "relevance": 0.55,
+   "raw_published": "Sun, 27 Dec 2026 12:44:54 GMT",
+   "id": "48460da1d237",
+   "market": "sa",
+   "signal": "pos",
+   "tickers": [],
+   "beneficiary": {
+    "name": "—",
+    "why": "لا يوجد مستفيد واضح"
+   },
+   "hurt": {
+    "name": "—",
+    "why": "لا يوجد متضرر واضح"
+   },
+   "impact": {
+    "energy": 0,
+    "banks": 0,
+    "petrochem": 0,
+    "insurance": 0,
+    "transport": 0,
+    "realestate": 0,
+    "cement": 0,
+    "tech": 0,
+    "smallcaps": 0,
+    "telecom": 0,
+    "health": 0,
+    "retail": 0,
+    "food": 0,
+    "utilities": 0,
+    "why": "صفقات الاستحواذ والاندماج تعيد تسعير الأصول وتخلق تكاملاً"
+   },
+   "impact_market": "sa",
+   "cf": 2,
+   "rules": [
+    "acquisition"
+   ],
+   "analysis": "rules",
+   "fundamental": {
+    "scope": {
+     "value": "micro",
+     "label_ar": "خاص بالشركة",
+     "note_ar": "خبر يخص شركة بعينها: أرباح أو إدارة أو استحواذ أو عقود."
+    },
+    "credibility": {
+     "tier": "B",
+     "kind": "خبر",
+     "label_ar": "وكالة موثوقة · خبر",
+     "note_ar": "وكالة أو صحيفة اقتصادية موثوقة تنقل الخبر، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
+    },
+    "expectations": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
+    },
+    "horizon": {
+     "value": "structural",
+     "label_ar": "تغيير هيكلي",
+     "note_ar": "حدث من هذا النوع (استحواذ، تشريع، تقنية بديلة، منافس جديد) قد يغيّر نموذج العمل أو هيكل السوق بشكل دائم."
+    },
+    "financials": {
+     "lines": [],
+     "label_ar": "لم يُحدَّد بند مالي آليًا",
+     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
+    },
+    "sentiment": {
+     "value": "calm",
+     "label_ar": "هادئ",
+     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
+    }
+   },
+   "fundamental_origin": "rules",
+   "first_seen_utc": "2026-12-27T14:54:51Z",
+   "brief_ar": "خبر من صحيفة مال (عبر Google News – معال) بتاريخ الأحد 27 ديسمبر يخص السوق السعودية. التصنيف الآلي للإشارة: إيجابي على الأرجح (درجة الثقة 2 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
+   "brief_origin": "template",
+   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
+   "day_local": "2026-12-27",
+   "age_hours": 2.2,
    "is_today": true
   },
   {
@@ -2261,7 +3069,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.6,
+   "age_hours": 2.2,
    "is_today": true
   },
   {
@@ -2348,7 +3156,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.7,
+   "age_hours": 2.3,
    "is_today": true
   },
   {
@@ -2440,7 +3248,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.7,
+   "age_hours": 2.3,
    "is_today": true
   },
   {
@@ -2529,7 +3337,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.8,
+   "age_hours": 2.3,
    "is_today": true
   },
   {
@@ -2618,7 +3426,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.8,
+   "age_hours": 2.4,
    "is_today": true
   },
   {
@@ -2707,7 +3515,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.8,
+   "age_hours": 2.4,
    "is_today": true
   },
   {
@@ -2794,7 +3602,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.9,
+   "age_hours": 2.5,
    "is_today": true
   },
   {
@@ -2887,7 +3695,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.9,
+   "age_hours": 2.5,
    "is_today": true
   },
   {
@@ -2974,854 +3782,64 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.9,
+   "age_hours": 2.5,
    "is_today": true
   },
   {
-   "title": "Saudi Arabia’s G20 presidency offers platform to shape global economic agenda - Arab News",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR3kwcmpVQ01CekVPWGxOeFNSbmNxZFk1bmNfamphRVNZckhfMXF5QVZka2ItTmdHQ3lNV1dLeEp2TlQ1YV9CZjNBY0RMZjJKMVQxTG15Mk11V3JaRTZ5QWZDcks1NkNzWjBkNHpwOGJIZUdCbl9XQzNLVHkzb05hTVExX1RfNnRrMEZOc0tHRHB1bHM4SkZVcV91SUVjamo5ZmpXUmFZM1UySjZtb0dKZzF1aXNXelZT?oc=5",
-   "source": "Arab News (عبر Google News – Arab News Business)",
-   "published_utc": "2026-12-27T12:01:37Z",
-   "published_riyadh": "2026-12-27 15:01:37",
+   "title": "Paying Allstate Every Month Was One Option. Owning the Stock Turned $1,000 Into More Than $4,000 in a Decade",
+   "link": "bbefd720-6dbb-3c62-ae3d-4b949ea806f8",
+   "source": "Yahoo Finance – Headlines",
+   "published_utc": "2026-12-27T14:34:07Z",
+   "published_riyadh": "2026-12-27 17:34:07",
    "precision": "second",
-   "fetched_at_utc": "2026-12-27T14:20:10Z",
+   "fetched_at_utc": "2026-12-27T14:54:32Z",
    "lang": "en",
-   "priority": 1,
-   "relevance": 0.55,
-   "raw_published": "Sun, 27 Dec 2026 12:01:37 GMT",
-   "id": "ef33c80c7e94",
-   "market": "sa",
-   "signal": "mix",
-   "tickers": [],
-   "beneficiary": {
-    "name": "—",
-    "why": "لا يوجد مستفيد واضح"
-   },
-   "hurt": {
-    "name": "—",
-    "why": "لا يوجد متضرر واضح"
-   },
-   "impact": {
-    "energy": 0,
-    "banks": 0,
-    "petrochem": 0,
-    "insurance": 0,
-    "transport": 0,
-    "realestate": 0,
-    "cement": 0,
-    "tech": 0,
-    "smallcaps": 0,
-    "telecom": 0,
-    "health": 0,
-    "retail": 0,
-    "food": 0,
-    "utilities": 0,
-    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
-   },
-   "impact_market": "sa",
-   "cf": 1,
-   "rules": [],
-   "analysis": "rules",
-   "fundamental": {
-    "scope": {
-     "value": "macro",
-     "label_ar": "كلّي",
-     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
-    },
-    "credibility": {
-     "tier": "B",
-     "kind": "خبر",
-     "label_ar": "وكالة موثوقة · خبر",
-     "note_ar": "وكالة أو صحيفة اقتصادية موثوقة تنقل الخبر، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
-    },
-    "expectations": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
-    },
-    "horizon": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
-    },
-    "financials": {
-     "lines": [],
-     "label_ar": "لم يُحدَّد بند مالي آليًا",
-     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
-    },
-    "sentiment": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لم تُرصد مفردات كافية لتقدير المزاج آليًا."
-    }
-   },
-   "fundamental_origin": "rules",
-   "first_seen_utc": "2026-12-27T14:20:35Z",
-   "brief_ar": "خبر من Arab News (عبر Google News – Arab News Business) بتاريخ الأحد 27 ديسمبر يخص السوق السعودية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
-   "brief_origin": "template",
-   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
-   "day_local": "2026-12-27",
-   "age_hours": 2.3,
-   "is_today": true
-  },
-  {
-   "title": "سهم \"حلواني إخوان\" يسجل أكبر وتيرة ارتفاع يومية في 3 أسابيع - العربية",
-   "link": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxOek9DaVc3Z2NfbDRuVG1sYXRxZ1RqdHNYR1M3OUdINV9jQzBoOG5lVXp3aDB5NFBfSlBzN3cyLU5hUUc4ZW1MVFZib2huZnpPbmNUNnJKdmZETzV5WlZYTjQ5M3lUMmhvYkpkVExndDZJdGpBSUNLalZ4TkpXY1VkaGN6OUdPbzBHVUVUS3ZCd25SSENLZXRGQk9aQm5TejdXNUQxX29LZHdUWjR3RTJHMmZiV0dFeDNwQ3JyTXRlMG1zWDVXdnBXNldQb1ZhR2ZVUlVMNmNLRUs4WXMzd0MzOEFEYVl0eDVNV3NDSVlsd19vWkhrZnl0amE2X3ZMbi0wQ3BqSVlXU3NyQm92MjZkUUhoTHRvYXB1U2QyMjdCdDh6MjViVDFybXhjRWRpTzBWS3YtQ1Q0QXk2bEM4MVhSSGdFejk2Q0oyalE1dXpZM0xGV2wtTFFrNk14MVVaNV9XODYyek9PRFZId3dSak9WclpjYTZhN012WElUN0xQc1JGTU5ON2wyS25SWmlCNmttRHVwWmVBUWpUOVZnYkZKNUEzRl9MZUxiY1M5SWdYTmdZVFZSTFB0dFprYk9iQmZvcDBjaGtVSEwzczMxQmMxRHktTnFYRF9ZMmRxY1JOVGpPMGdIR3NQdk4tVXnSAfIDQVVfeXFMTWdKZDZ6ekZQMkhBOEtlek1GUG9CaHAwQmhKNmNtdHd1S292QjE1QThLU1hzanFYREUtemp4dUpmVDhxeThISkZmMktOcEJOSXZLcWppOW4zb3B0TllmN0RRN3ZBQjllN2d4VDg5MEk0S0JraElJWURFUExXS2dfZmJjYjFmajFYT2hVZ3lUTnBuMUpGck1ES3RUUXJOWmFKeGF0UWM5dXN0QVVwUHZxUVhHVWdlUXNRME9rWEtxSEl3UV9CUzdhXy1aT3NUWjFxd2lnZjZEZmpnb0tfNlhlcW5MMThaN1hUTFRWS1pQYWV2dXdxWkhkQmxOdFo2c0ZuaENLR0RWTlQ0LWZubUJ1bTRJa3J3OV9KVnVHbUhxWnhPMU1sUEczak9CaXBXT0M5X0c3UGVzZUxBZWVjaVlPZlFzdHVJUnpzcGxLM2cxaG8ybDUzTlZscEZnWjB5X0IzeU8yWVlndTV6dUpuY2MxYWppa2h1UUFELXBLZWtqR1N3dEk0SkluekE0WjFsTlVDSDN5RFRxUmJHQnFHUWJMaU9RVHVMRnFJLU1RdFBXLVdBSXdOUks2cWdmaEdqQ2pTM191R2pLeVBqNlQ4d1hvWmlYRXpVR3o5RVkxczlUaDZKV2RxM3N6dlJKWEhXLTdDR0lB?oc=5",
-   "source": "العربية (عبر Google News – السوق السعودية)",
-   "published_utc": "2026-12-27T11:46:00Z",
-   "published_riyadh": "2026-12-27 14:46:00",
-   "precision": "second",
-   "fetched_at_utc": "2026-12-27T14:20:10Z",
-   "lang": "ar",
-   "priority": 1,
-   "relevance": 0.55,
-   "raw_published": "Sun, 27 Dec 2026 11:46:00 GMT",
-   "id": "af6781c83c65",
-   "market": "sa",
-   "signal": "mix",
-   "tickers": [
-    {
-     "code": "6001",
-     "name_ar": "حلواني",
-     "market": "sa"
-    }
-   ],
-   "beneficiary": {
-    "name": "—",
-    "why": "لا يوجد مستفيد واضح"
-   },
-   "hurt": {
-    "name": "—",
-    "why": "لا يوجد متضرر واضح"
-   },
-   "impact": {
-    "energy": 0,
-    "banks": 0,
-    "petrochem": 0,
-    "insurance": 0,
-    "transport": 0,
-    "realestate": 0,
-    "cement": 0,
-    "tech": 0,
-    "smallcaps": 0,
-    "telecom": 0,
-    "health": 0,
-    "retail": 0,
-    "food": 0,
-    "utilities": 0,
-    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
-   },
-   "impact_market": "sa",
-   "cf": 1,
-   "rules": [],
-   "analysis": "rules",
-   "fundamental": {
-    "scope": {
-     "value": "micro",
-     "label_ar": "خاص بالشركة",
-     "note_ar": "خبر يخص شركة بعينها: أرباح أو إدارة أو استحواذ أو عقود."
-    },
-    "credibility": {
-     "tier": "B",
-     "kind": "خبر",
-     "label_ar": "وكالة موثوقة · خبر",
-     "note_ar": "وكالة أو صحيفة اقتصادية موثوقة تنقل الخبر، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
-    },
-    "expectations": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
-    },
-    "horizon": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
-    },
-    "financials": {
-     "lines": [],
-     "label_ar": "لم يُحدَّد بند مالي آليًا",
-     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
-    },
-    "sentiment": {
-     "value": "calm",
-     "label_ar": "هادئ",
-     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
-    }
-   },
-   "fundamental_origin": "rules",
-   "first_seen_utc": "2026-12-27T14:20:35Z",
-   "brief_ar": "خبر من العربية (عبر Google News – السوق السعودية) بتاريخ الأحد 27 ديسمبر يتعلق بـشركة حلواني (6001) ضمن السوق السعودية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
-   "brief_origin": "template",
-   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
-   "day_local": "2026-12-27",
-   "age_hours": 2.6,
-   "is_today": true
-  },
-  {
-   "title": "\"الكثيري القابضة\" السعودية تقر خطة معالجة الخسائر المتراكمة - الاقتصادية",
-   "link": "https://news.google.com/rss/articles/CBMilwRBVV95cUxNN2duejJaWmdCcmc3Z2xYZDEyWHdXVGh5Q2RhcFUxeUg3VGIzOU5YdzFOSmpveUZxWEc3WnFoMHVYYlNNQkhUUVlPOF9TYnAzVzBQNVM4QVh0WDhJZm5YOVdESFQ1TlVjeGJzSHJlWVFueG1kM2prYUpiLWlSMFpycmxoRjZyWmhCUFgxVzBWRnBJbWJpSDNGc05nMVdtQkN2R0lHRU9MNjR5Ty1ZUFpWWTNiMGcwXzZQT3dfX25VdzF5bDJZRWlCcHZic3h2SjFIVk5lUnFEbDE2WlR1SXNJc2FOSVFRcjVqLTlqYmdDZVlIV1l1NEpnOXQ3VkN0cERpMVgzUzQ1MFNSRjBYMjJ5U1NYRjJCc18zeENZSE96eUZOaDlaWnhPR2VxdzRMcEpkdjRTRVFwTHVXWUdZUW1ISW9sc1dOMk9sTlR1ei1ybEt0eG41RF92VTZOd3l5cVJ2NTlnemNiUVl6QjlHRHlXRm9ncWhEdkZFTkkxZHhvWHVGUzhBeHhwR2xveWRUajRDbGVZXzQtWEwyRWJBdGUzQ2wwZG5Kenk4am54Nm9NaFhSRzg5OGh5Q01ncW5mUWRPYzhZZEF3M1FRM0dCdzJJczc5OXM5SmVtMXh4UTQ2M1IweXlRSE9nZE8xMjJtTG1oc2Z5M3p3ZWxrcEg0VGh4VjdZcFVDRmFzNFZpTDU4LXAzNFk3WUFZ?oc=5",
-   "source": "الاقتصادية (عبر Google News – الاقتصادية)",
-   "published_utc": "2026-12-27T11:23:43Z",
-   "published_riyadh": "2026-12-27 14:23:43",
-   "precision": "second",
-   "fetched_at_utc": "2026-12-27T14:20:10Z",
-   "lang": "ar",
-   "priority": 1,
-   "relevance": 0.55,
-   "raw_published": "Sun, 27 Dec 2026 11:23:43 GMT",
-   "id": "f91ef70b17a1",
-   "market": "sa",
-   "signal": "neg",
-   "tickers": [],
-   "beneficiary": {
-    "name": "—",
-    "why": "لا يوجد مستفيد واضح"
-   },
-   "hurt": {
-    "name": "—",
-    "why": "لا يوجد متضرر واضح"
-   },
-   "impact": {
-    "energy": 0,
-    "banks": 0,
-    "petrochem": 0,
-    "insurance": 0,
-    "transport": 0,
-    "realestate": 0,
-    "cement": 0,
-    "tech": 0,
-    "smallcaps": 0,
-    "telecom": 0,
-    "health": 0,
-    "retail": 0,
-    "food": 0,
-    "utilities": 0,
-    "why": "نتائج سلبية تضغط على السهم"
-   },
-   "impact_market": "sa",
-   "cf": 2,
-   "rules": [
-    "earnings_down"
-   ],
-   "analysis": "rules",
-   "fundamental": {
-    "scope": {
-     "value": "macro",
-     "label_ar": "كلّي",
-     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
-    },
-    "credibility": {
-     "tier": "B",
-     "kind": "خبر",
-     "label_ar": "وكالة موثوقة · خبر",
-     "note_ar": "وكالة أو صحيفة اقتصادية موثوقة تنقل الخبر، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
-    },
-    "expectations": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ لم تُرصد مقارنة واضحة بالتوقعات في هذا الخبر."
-    },
-    "horizon": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
-    },
-    "financials": {
-     "lines": [],
-     "label_ar": "لم يُحدَّد بند مالي آليًا",
-     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
-    },
-    "sentiment": {
-     "value": "calm",
-     "label_ar": "هادئ",
-     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
-    }
-   },
-   "fundamental_origin": "rules",
-   "first_seen_utc": "2026-12-27T14:20:35Z",
-   "brief_ar": "خبر من الاقتصادية (عبر Google News – الاقتصادية) بتاريخ الأحد 27 ديسمبر يخص السوق السعودية. التصنيف الآلي للإشارة: سلبي على الأرجح (درجة الثقة 2 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
-   "brief_origin": "template",
-   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
-   "day_local": "2026-12-27",
-   "age_hours": 2.9,
-   "is_today": true
-  },
-  {
-   "title": "US stock trading through Saudi firms rises 26% to $72.5bn in Q3 - Arab News",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVnhQczFoREkyNWlwbWJKeVR4ekVUNC1Jc0NLeUpUd3ZHV2Nid1RSUldiVkVBSGtWY3VfX1l4dFVOaEVDMGFZMlE1TUh2Rm9pM18yS1Q1eFpHZlo3YTQ4aE4ybGxYMEY4cVlTMkFGT0FQbEJ2dDV2YWpua3RySE1mMEJhbGVBeGRkVEpFV0ZrU0tnUjljdlJmbHBUamFMUENVSDBNcg?oc=5",
-   "source": "Arab News (عبر Google News – Arab News Business)",
-   "published_utc": "2026-12-27T11:23:28Z",
-   "published_riyadh": "2026-12-27 14:23:28",
-   "precision": "second",
-   "fetched_at_utc": "2026-12-27T14:20:10Z",
-   "lang": "en",
-   "priority": 1,
-   "relevance": 0.55,
-   "raw_published": "Sun, 27 Dec 2026 11:23:28 GMT",
-   "id": "b7100ef91b1d",
-   "market": "sa",
-   "signal": "mix",
-   "tickers": [],
-   "beneficiary": {
-    "name": "—",
-    "why": "لا يوجد مستفيد واضح"
-   },
-   "hurt": {
-    "name": "—",
-    "why": "لا يوجد متضرر واضح"
-   },
-   "impact": {
-    "energy": 0,
-    "banks": 0,
-    "petrochem": 0,
-    "insurance": 0,
-    "transport": 0,
-    "realestate": 0,
-    "cement": 0,
-    "tech": 0,
-    "smallcaps": 0,
-    "telecom": 0,
-    "health": 0,
-    "retail": 0,
-    "food": 0,
-    "utilities": 0,
-    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
-   },
-   "impact_market": "sa",
-   "cf": 1,
-   "rules": [],
-   "analysis": "rules",
-   "fundamental": {
-    "scope": {
-     "value": "macro",
-     "label_ar": "كلّي",
-     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
-    },
-    "credibility": {
-     "tier": "B",
-     "kind": "خبر",
-     "label_ar": "وكالة موثوقة · خبر",
-     "note_ar": "وكالة أو صحيفة اقتصادية موثوقة تنقل الخبر، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
-    },
-    "expectations": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
-    },
-    "horizon": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
-    },
-    "financials": {
-     "lines": [],
-     "label_ar": "لم يُحدَّد بند مالي آليًا",
-     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
-    },
-    "sentiment": {
-     "value": "calm",
-     "label_ar": "هادئ",
-     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
-    }
-   },
-   "fundamental_origin": "rules",
-   "first_seen_utc": "2026-12-27T14:20:35Z",
-   "brief_ar": "خبر من Arab News (عبر Google News – Arab News Business) بتاريخ الأحد 27 ديسمبر يخص السوق السعودية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
-   "brief_origin": "template",
-   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
-   "day_local": "2026-12-27",
-   "age_hours": 3.0,
-   "is_today": true
-  },
-  {
-   "title": "أسرة هالة زايد تحذر من تداول شائعات بشأن حالتها الصحية: هذا مصدر المعلومات فقط - اليوم السابع",
-   "link": "https://news.google.com/rss/articles/CBMizwNBVV95cUxOajhvQ1h0TkFXOTVnREh3Qlg5cDVfdWVqZFdLR1FFajVrSXVFUldfbHZoaThlSmsxc3pGRVROd1dNNmk3U3lmbnJKbENUWXBMVVhLNExtUXdZNWgzU25TT2RxY2FCTGdOd1M1U3ExQTdyLWdoamUyazA4ZUJ1WjB5WnUxamdydGFGQ01HazV0UnVVWWxsd2dSVjRzdlo1OVgyT2w5Q0M4dmhEaTNBeXg5Q1Z3NTVIVXBwVnhZcVM0TkNRc1haOTVUblkzX3EtX1ItbnM1TncxNkhqOXRBZmJrYmhUdlFoZEVtY2xnWk1QNENwR2docUFpZlJwTlJGOUhsZ0tzVlBzZ1p6NlVwRFo3T0RHdU9xVzV3TlFWelJuQ1ljT0prdGJhYzJGXy1aU24xa08tNUZPSGNVWGhkSDBIVFlQWGhZMWJlbU1mX1dMdUJqWi05cG55aTRvSWp1STJmcGZFdFpVUkJuVDBJd0pFaGdMS09qMmZQYmpjWGpBYkl6TE1RMlJZRFkyTzBkQW94VGxqRzcyRXM0UDZHbjB5THA0U05lekh2bVZZM0l4NmtRTFlKMXFqU0xNQVRpWTgyWjRHaHdQOWk3RWdNQ00w0gHKA0FVX3lxTE1Zd0s5YnVhS2p1dVB4U3JvMVAtSlNNNUp3M2xoLWQyb09XX29CaHFCdUFYZDhzdUZOcU1WRkY0MzFFbkhDLUpkRXl1OTZ2ZjRueTBZQ0pvVzVzTDRXWnpPcE5uYWJUNkFRRUtJN2laQ01kTFp2Ny1MVmhuRHgtaEw0SWZ6elFYanNPdlhkNG91NWpRclNvdnY3ekpfTnlMRVBuLTNUZi1xTW52SGdRdWJPOFd3MlA4T2NfMmlaem85aWxzTExKbV9PbTRvQ094X2tRdmRBOHJ6X2VncGJrSVRjVl8zR3VfSnpZWnNtVDJtVjIyTlowN1pERFhRaVcyNnVveUZ0ci1SRTNGSjNzSzJYc08xeDAtaGpvTlg0dEliYUQxdzlPS25pR1BOR3JBVXRlT1ZFdTVYX1Rydm85X2h2WXBBQmdJR1I3R1dTYU9ScmxSU3QyTkwweXAtREs0TVhHRWdCTW5CR3J1dDZVb1dHeWVuNnZLSHZQb3NVUFV3QTZ0YnB3X2szczBXenU5Nm9NazN6X0k4bS1kajQyRGV2R2MxeFlHYmh6REdydkVuc1BzSjBoQ1U2bjM3Szg2RjRycDJtTVFlcVhn?oc=5",
-   "source": "اليوم السابع (عبر Google News – تداول/تاسي)",
-   "published_utc": "2026-12-27T11:01:00Z",
-   "published_riyadh": "2026-12-27 14:01:00",
-   "precision": "second",
-   "fetched_at_utc": "2026-12-27T14:20:10Z",
-   "lang": "ar",
-   "priority": 1,
-   "relevance": 0.55,
-   "raw_published": "Sun, 27 Dec 2026 11:01:00 GMT",
-   "id": "b8a452212528",
-   "market": "sa",
-   "signal": "mix",
-   "tickers": [],
-   "beneficiary": {
-    "name": "—",
-    "why": "لا يوجد مستفيد واضح"
-   },
-   "hurt": {
-    "name": "—",
-    "why": "لا يوجد متضرر واضح"
-   },
-   "impact": {
-    "energy": 0,
-    "banks": 0,
-    "petrochem": 0,
-    "insurance": 0,
-    "transport": 0,
-    "realestate": 0,
-    "cement": 0,
-    "tech": 0,
-    "smallcaps": 0,
-    "telecom": 0,
-    "health": 0,
-    "retail": 0,
-    "food": 0,
-    "utilities": 0,
-    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
-   },
-   "impact_market": "sa",
-   "cf": 1,
-   "rules": [],
-   "analysis": "rules",
-   "fundamental": {
-    "scope": {
-     "value": "macro",
-     "label_ar": "كلّي",
-     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
-    },
-    "credibility": {
-     "tier": "C",
-     "kind": "خبر",
-     "label_ar": "مصدر غير مصنّف · خبر",
-     "note_ar": "مصدر غير مصنّف أو مجمّع فقط، ويُستحسن التثبت من الأصل، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
-    },
-    "expectations": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
-    },
-    "horizon": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
-    },
-    "financials": {
-     "lines": [],
-     "label_ar": "لم يُحدَّد بند مالي آليًا",
-     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
-    },
-    "sentiment": {
-     "value": "calm",
-     "label_ar": "هادئ",
-     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
-    }
-   },
-   "fundamental_origin": "rules",
-   "first_seen_utc": "2026-12-27T14:20:35Z",
-   "brief_ar": "خبر من اليوم السابع (عبر Google News – تداول/تاسي) بتاريخ الأحد 27 ديسمبر يخص السوق السعودية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
-   "brief_origin": "template",
-   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
-   "day_local": "2026-12-27",
-   "age_hours": 3.3,
-   "is_today": true
-  },
-  {
-   "title": "خبراء: انكماش السيولة يضغط على \"تاسي\" مع اقتراب الإغلاق السنوي - مباشر",
-   "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxOa25NTWRKWEc0MFdZYngtU0loQy1kNkNLYUFNQkdjZ08zMnpnZzJBRzdNV0RVYlN5RnpQUXNLMFFnb1VKbGxVRjVLdTZ2N0VyQ3hySmFxMWloLWt5UVNiYXl4bjRUVkx1Q2lyeUo5X1FYX0VHaUpCN0k4NmpVRzZVOTFfMjZKSzcyeHd2cE4tbHIxNFBxU2prSE16U1hhYWtuMEVHT29razlrWjJ3UVBTR3ktZWVYTzFyMURnbkFSelNHRWUwVDQ0LUNzMWJMZTZYVTZNQkJueUg2TXpyY0dobWRjcG9NNGZvRmVodWc5NkwxZmF3cmh1VXBHeXVtYzBlQUJfQXltcmJUVkl1RE14clc2bmVYN0xmNGI5TV91RUVicU5UMGNhVTZFSEpGZ2xkRUp2ZXdJNngtOFFPRTBJZ1dVSkZiTVo1by1SdS1qdENoekNPSnBtSUZSdGpodU5TelB1bnRLZ2RpVjVUeWxNbUZlSldZUnM4d0J3YVlPVHVyWmNGaUFpaHN1cmRqb2lSTGJfUVhzTkRVd0FtWERqZzJQOTdSd3l3Qk1BYi0wZm9ueklWRGQwVnhfZ2t0R2Q2czNUWS1vRkpCVGJKbGU1dWZQSm5CQ2kwX0t2SXVjeVVqcTZua3pZNHgzNU0yUQ?oc=5",
-   "source": "مباشر (عبر Google News – تداول/تاسي)",
-   "published_utc": "2026-12-27T10:58:30Z",
-   "published_riyadh": "2026-12-27 13:58:30",
-   "precision": "second",
-   "fetched_at_utc": "2026-12-27T14:20:10Z",
-   "lang": "ar",
-   "priority": 1,
-   "relevance": 0.55,
-   "raw_published": "Sun, 27 Dec 2026 10:58:30 GMT",
-   "id": "4c10c71d2458",
-   "market": "sa",
-   "signal": "mix",
-   "tickers": [],
-   "beneficiary": {
-    "name": "—",
-    "why": "لا يوجد مستفيد واضح"
-   },
-   "hurt": {
-    "name": "—",
-    "why": "لا يوجد متضرر واضح"
-   },
-   "impact": {
-    "energy": 0,
-    "banks": 0,
-    "petrochem": 0,
-    "insurance": 0,
-    "transport": 0,
-    "realestate": 0,
-    "cement": 0,
-    "tech": 0,
-    "smallcaps": 0,
-    "telecom": 0,
-    "health": 0,
-    "retail": 0,
-    "food": 0,
-    "utilities": 0,
-    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
-   },
-   "impact_market": "sa",
-   "cf": 1,
-   "rules": [],
-   "analysis": "rules",
-   "fundamental": {
-    "scope": {
-     "value": "macro",
-     "label_ar": "كلّي",
-     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
-    },
-    "credibility": {
-     "tier": "B",
-     "kind": "خبر",
-     "label_ar": "وكالة موثوقة · خبر",
-     "note_ar": "وكالة أو صحيفة اقتصادية موثوقة تنقل الخبر، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
-    },
-    "expectations": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
-    },
-    "horizon": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
-    },
-    "financials": {
-     "lines": [
-      "cashflow"
-     ],
-     "label_ar": "التدفق النقدي",
-     "note_ar": "التوزيعات وبرامج الأسهم والسيولة تمس التدفق النقدي مباشرة."
-    },
-    "sentiment": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لم تُرصد مفردات كافية لتقدير المزاج آليًا."
-    }
-   },
-   "fundamental_origin": "rules",
-   "first_seen_utc": "2026-12-27T14:20:35Z",
-   "brief_ar": "خبر من مباشر (عبر Google News – تداول/تاسي) بتاريخ الأحد 27 ديسمبر يخص السوق السعودية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
-   "brief_origin": "template",
-   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
-   "day_local": "2026-12-27",
-   "age_hours": 3.4,
-   "is_today": true
-  },
-  {
-   "title": "عُمانتل وأوكيو للاستكشاف يقودان قيم التداول ببورصة مسقط جلسة الأحد - مباشر",
-   "link": "https://news.google.com/rss/articles/CBMingRBVV95cUxPc1NKb1diV3otTzh6WmNyaUkwZ1AxazRGeTRXUWdWRFlBN3hMTDNvY1lqTmpVWDZ6TFZITGtwTDBRSW5EcEZ6aVRhcC1VOVRzZGlQOVh3UVhSQ290Q2o2RFpGZGhQa3dXOXAtanlwVF92X2FJTzBKWWw2OUpZdHl0dEljMnlGb3RoSFNEdy1MSzNVOVF5TGZfZXdZTjU5bkp5S3psTFFUcnRVdTJ4ODBTVDlVeUpRcngzTzFfcnotYzVWbkRrR0RJU1pFcXBNejlta3N2X1hpUnhNT0pBV0x4NjdhSmdqU25VWHJTQ2hhNWlXMC1uaUs2MmxpZG5laWVaWjBXODN0SkprZzA2akRuTkpaR1VSMVBWZ1gtMzRtYU1CdjNwZHVBUUQyQzJhUTFWdTBtdUZGMkFPVEhIdUFjSVMxUV9QejFEcmpmWUNVNllRNmtlYnhuNllzUzJnWGhYdGRjcWlmVkN3bEtnWUljSTBfU0Y1b0U0UkZZT2xkMTdSSUREZkRWQU1UNU93Qk9XUDVPdEdZWTNiNUtVeF9PY1dyUXNXd1VuRUlCRjI4UjQ4X0ZxdkVnS1dMQnBBbS15Y3dLWVh5QkQwdjkyYUEyV1RwRzBpM0xJR2NJTjJrYVI2Q24xeWpEdTRlTEpKS1NxRmprZkV5LWZtclBBR3RENXh2TjdCLW9HUDNHMnR5TlM2NXlSYUV1amprS2lKUQ?oc=5",
-   "source": "مباشر (عبر Google News – تداول/تاسي)",
-   "published_utc": "2026-12-27T10:57:48Z",
-   "published_riyadh": "2026-12-27 13:57:48",
-   "precision": "second",
-   "fetched_at_utc": "2026-12-27T14:20:10Z",
-   "lang": "ar",
-   "priority": 1,
-   "relevance": 0.7,
-   "raw_published": "Sun, 27 Dec 2026 10:57:48 GMT",
-   "id": "8afeefa0578f",
-   "market": "sa",
-   "signal": "mix",
-   "tickers": [],
-   "beneficiary": {
-    "name": "—",
-    "why": "لا يوجد مستفيد واضح"
-   },
-   "hurt": {
-    "name": "—",
-    "why": "لا يوجد متضرر واضح"
-   },
-   "impact": {
-    "energy": 0,
-    "banks": 0,
-    "petrochem": 0,
-    "insurance": 0,
-    "transport": 0,
-    "realestate": 0,
-    "cement": 0,
-    "tech": 0,
-    "smallcaps": 0,
-    "telecom": 0,
-    "health": 0,
-    "retail": 0,
-    "food": 0,
-    "utilities": 0,
-    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
-   },
-   "impact_market": "sa",
-   "cf": 1,
-   "rules": [],
-   "analysis": "rules",
-   "fundamental": {
-    "scope": {
-     "value": "macro",
-     "label_ar": "كلّي",
-     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
-    },
-    "credibility": {
-     "tier": "B",
-     "kind": "خبر",
-     "label_ar": "وكالة موثوقة · خبر",
-     "note_ar": "وكالة أو صحيفة اقتصادية موثوقة تنقل الخبر، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
-    },
-    "expectations": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
-    },
-    "horizon": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
-    },
-    "financials": {
-     "lines": [],
-     "label_ar": "لم يُحدَّد بند مالي آليًا",
-     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
-    },
-    "sentiment": {
-     "value": "calm",
-     "label_ar": "هادئ",
-     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
-    }
-   },
-   "fundamental_origin": "rules",
-   "first_seen_utc": "2026-12-27T14:20:35Z",
-   "brief_ar": "خبر من مباشر (عبر Google News – تداول/تاسي) بتاريخ الأحد 27 ديسمبر يخص السوق السعودية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
-   "brief_origin": "template",
-   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
-   "day_local": "2026-12-27",
-   "age_hours": 3.4,
-   "is_today": true
-  },
-  {
-   "title": "دبي تسجل ارتفاعًا بـ 0.6% والسوق السعودية تنخفض قليلاً - مانكيش نت",
-   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOZWtudUxyNEpUVldNbkw3OFM3WkcwYUVGR3IxbUE1REtkcGp1VnN1T2VwNW1MaGZEd1RDSkhnUVRYV3NzMVVHZDh6V0JMSEg0NmFaVmI0YVVNVzZKUWhZek5hY2ZvTS14dEFROGJxWjc1VEIyUF8xUmgyejdHbWREMGxDQnFvZnREc2xaZXVsZWtwQmstWGR4VlpSZy1YWEk2Ynh3N1VVekZVbGFfeGNiQ3E4TnJDakJzSHloSnBCTkg1RzN2ZUtfbEpud2NQZ2VCQ2J5Q0hzUjBUNEliTmNvOFEzUEZvZ0NTNV9laEVMNU5zcnNqeUlIZ0xyenpDS2h5MEc5a2YwUzJ6NVVXbHJiQ2VBY0lBbWc1UG5mMXBFY3ZDTHBQRVVfc3VBNEVOdHJpQTNVUnNtRjZKZFFa?oc=5",
-   "source": "مانكيش نت (عبر Google News – السوق السعودية)",
-   "published_utc": "2026-12-27T10:57:14Z",
-   "published_riyadh": "2026-12-27 13:57:14",
-   "precision": "second",
-   "fetched_at_utc": "2026-12-27T14:20:10Z",
-   "lang": "ar",
-   "priority": 1,
-   "relevance": 0.55,
-   "raw_published": "Sun, 27 Dec 2026 10:57:14 GMT",
-   "id": "f0c57e80beb1",
-   "market": "sa",
-   "signal": "mix",
-   "tickers": [],
-   "beneficiary": {
-    "name": "—",
-    "why": "لا يوجد مستفيد واضح"
-   },
-   "hurt": {
-    "name": "—",
-    "why": "لا يوجد متضرر واضح"
-   },
-   "impact": {
-    "energy": 0,
-    "banks": 0,
-    "petrochem": 0,
-    "insurance": 0,
-    "transport": 0,
-    "realestate": 0,
-    "cement": 0,
-    "tech": 0,
-    "smallcaps": 0,
-    "telecom": 0,
-    "health": 0,
-    "retail": 0,
-    "food": 0,
-    "utilities": 0,
-    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
-   },
-   "impact_market": "sa",
-   "cf": 1,
-   "rules": [],
-   "analysis": "rules",
-   "fundamental": {
-    "scope": {
-     "value": "macro",
-     "label_ar": "كلّي",
-     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
-    },
-    "credibility": {
-     "tier": "C",
-     "kind": "خبر",
-     "label_ar": "مصدر غير مصنّف · خبر",
-     "note_ar": "مصدر غير مصنّف أو مجمّع فقط، ويُستحسن التثبت من الأصل، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
-    },
-    "expectations": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
-    },
-    "horizon": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
-    },
-    "financials": {
-     "lines": [],
-     "label_ar": "لم يُحدَّد بند مالي آليًا",
-     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
-    },
-    "sentiment": {
-     "value": "calm",
-     "label_ar": "هادئ",
-     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
-    }
-   },
-   "fundamental_origin": "rules",
-   "first_seen_utc": "2026-12-27T14:20:35Z",
-   "brief_ar": "خبر من مانكيش نت (عبر Google News – السوق السعودية) بتاريخ الأحد 27 ديسمبر يخص السوق السعودية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
-   "brief_origin": "template",
-   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
-   "day_local": "2026-12-27",
-   "age_hours": 3.4,
-   "is_today": true
-  },
-  {
-   "title": "مؤشر الاسهم السعودية يسجل تراجعا طفيفا في مستهل التداولات - الوقائع الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sd1FCVkZFZm9BY25DZ0hhNldmU0MycXJrOW5heW4xajlvQWYzQURNNFJKM1RmTGp3eVNJaWFWNno3TFU1dVVDUHlRZw?oc=5",
-   "source": "الوقائع الإخبارية (عبر Google News – السوق السعودية)",
-   "published_utc": "2026-12-27T10:52:30Z",
-   "published_riyadh": "2026-12-27 13:52:30",
-   "precision": "second",
-   "fetched_at_utc": "2026-12-27T14:20:10Z",
-   "lang": "ar",
-   "priority": 1,
-   "relevance": 0.85,
-   "raw_published": "Sun, 27 Dec 2026 10:52:30 GMT",
-   "id": "a12bf9c80d5e",
-   "market": "sa",
-   "signal": "mix",
-   "tickers": [],
-   "beneficiary": {
-    "name": "—",
-    "why": "لا يوجد مستفيد واضح"
-   },
-   "hurt": {
-    "name": "—",
-    "why": "لا يوجد متضرر واضح"
-   },
-   "impact": {
-    "energy": 0,
-    "banks": 0,
-    "petrochem": 0,
-    "insurance": 0,
-    "transport": 0,
-    "realestate": 0,
-    "cement": 0,
-    "tech": 0,
-    "smallcaps": 0,
-    "telecom": 0,
-    "health": 0,
-    "retail": 0,
-    "food": 0,
-    "utilities": 0,
-    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
-   },
-   "impact_market": "sa",
-   "cf": 1,
-   "rules": [],
-   "analysis": "rules",
-   "fundamental": {
-    "scope": {
-     "value": "macro",
-     "label_ar": "كلّي",
-     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
-    },
-    "credibility": {
-     "tier": "C",
-     "kind": "خبر",
-     "label_ar": "مصدر غير مصنّف · خبر",
-     "note_ar": "مصدر غير مصنّف أو مجمّع فقط، ويُستحسن التثبت من الأصل، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
-    },
-    "expectations": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
-    },
-    "horizon": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
-    },
-    "financials": {
-     "lines": [],
-     "label_ar": "لم يُحدَّد بند مالي آليًا",
-     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
-    },
-    "sentiment": {
-     "value": "calm",
-     "label_ar": "هادئ",
-     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
-    }
-   },
-   "fundamental_origin": "rules",
-   "first_seen_utc": "2026-12-27T14:20:35Z",
-   "brief_ar": "خبر من الوقائع الإخبارية (عبر Google News – السوق السعودية) بتاريخ الأحد 27 ديسمبر يخص السوق السعودية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
-   "brief_origin": "template",
-   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
-   "day_local": "2026-12-27",
-   "age_hours": 3.5,
-   "is_today": true
-  },
-  {
-   "title": "\"رتال\" : توقيع اتفاقية تطوير مشروع في حديقة الملك سلمان بـ 2.2 مليار ريال - الاقتصادية",
-   "link": "https://news.google.com/rss/articles/CBMiwARBVV95cUxPM1pfelp3akd1UmhWRHF3X2NBSGNBcU1RUXV5SFk5TDZDeXdyVi1NdDFMT3lsd1B5Q0lBT2lkSm5xT3lYSl9xWFBPN1hONzVpVDF2akJzaVVBcF9oOW1oVG91R1J4bEJNRVlvOEdqdGJnaUtmQ3R3d1hoWkhHdzNqcFdsVU15eGlsX20tdk9IQWJha1ZKbXdZZjJKM3F2bmN4YnNUbHg1OEJVcjR5S0RGNWJOdlpEdHRPTnQ4Y0VidTEzYkl0c0puaHhiUm9SUThVQnY1WGZWZ0d3NWg1TTNPQ0kyN2NyOW5INnRKTHFHV0oyY0VBS0t5MlkzOE5GNnhrQlhlWEwwV3pxVmVFa2pwTXR3amRncVo0ekZtbkJsSTVaZURMT2JNUnVYeFlRcC1pM1FteXFBbGl5cjVRS1BUX3lLSE16SzdSemwtNGNhOEFSR2NkWUJrTzdyelpVX05PbjVUb2dZQi00SERDdVBudllqX1Z1NGpNQThOR2NKa0MzYUZKV3lJeDZpRGdmY042UzhiS1JMYnVkcXZzZlV1aDFYRU9ZeTdPMFI0Q3Q0RmlKRFFrOGdIYkpNRTdoM054TDJpd29OS3E5M3BOUldiTktUMHowYzVLYldvU0lQVUhEUlZwWmVLZEdoc1R0ZDgxb3dmaU9SNGp3dVBMLTJSMktYZThrNGlyaGxqTV9sRk1sVjhNbV9IZnRLNlB2a3RwU1FzQ2xrYXd4aVdtTngxVnJ4UW01OTZ1bUpfamhZdGg?oc=5",
-   "source": "الاقتصادية (عبر Google News – الاقتصادية)",
-   "published_utc": "2026-12-27T10:48:15Z",
-   "published_riyadh": "2026-12-27 13:48:15",
-   "precision": "second",
-   "fetched_at_utc": "2026-12-27T14:20:10Z",
-   "lang": "ar",
-   "priority": 1,
-   "relevance": 0.85,
-   "raw_published": "Sun, 27 Dec 2026 10:48:15 GMT",
-   "id": "5e57acd9ce45",
-   "market": "sa",
+   "priority": 3,
+   "relevance": 1.0,
+   "raw_published": "Sun, 27 Dec 2026 14:34:07 +0000",
+   "market_hint": "us",
+   "id": "50150e97115d",
+   "market": "us",
    "signal": "pos",
    "tickers": [],
    "beneficiary": {
-    "name": "الأسمنت",
-    "why": "أعلى أثر إيجابي بحسب القواعد"
+    "name": "الراجحي (1120) والبنوك",
+    "why": "ارتفاع هامش الفائدة الصافي"
    },
    "hurt": {
-    "name": "—",
-    "why": "لا يوجد متضرر واضح"
+    "name": "العقار والشركات المثقلة بالديون",
+    "why": "ارتفاع تكلفة التمويل والرهن العقاري"
    },
    "impact": {
     "energy": 0,
-    "banks": 0,
+    "banks": 2,
     "petrochem": 0,
-    "insurance": 0,
+    "insurance": 1,
     "transport": 0,
-    "realestate": 0,
-    "cement": 1,
-    "tech": 0,
-    "smallcaps": 1,
+    "realestate": -2,
+    "cement": -1,
+    "tech": -1,
+    "smallcaps": -2,
     "telecom": 0,
     "health": 0,
     "retail": 0,
     "food": 0,
     "utilities": 0,
-    "why": "ترسية عقد أو اتفاقية تعزز الإيرادات المستقبلية"
+    "why": "ربط الريال بالدولار ينقل قرار الفيدرالي إلى ساما: هامش الفائدة للبنوك يتحسن، وتكلفة التمويل ترتفع على العقار والشركات الصغيرة · خبر يخص قطاع التأمين · برامج استرداد الأسهم تدعم السعر وربحية السهم"
    },
-   "impact_market": "sa",
-   "cf": 2,
+   "impact_market": "both",
+   "cf": 3,
    "rules": [
-    "contract_award"
+    "fed_hike",
+    "insurance_sector",
+    "buyback"
    ],
    "analysis": "rules",
    "fundamental": {
     "scope": {
-     "value": "micro",
-     "label_ar": "خاص بالشركة",
-     "note_ar": "خبر يخص شركة بعينها: أرباح أو إدارة أو استحواذ أو عقود."
+     "value": "macro",
+     "label_ar": "كلّي",
+     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
     },
     "credibility": {
      "tier": "B",
@@ -3841,51 +3859,53 @@
     },
     "financials": {
      "lines": [
-      "capex"
+      "margin",
+      "cashflow"
      ],
-     "label_ar": "الإنفاق الرأسمالي",
-     "note_ar": "التوسعات والمشاريع الجديدة ترفع الإنفاق الرأسمالي قبل أن تظهر عوائدها."
+     "label_ar": "هامش الربح، التدفق النقدي",
+     "note_ar": "تغيّر التكاليف أو الأسعار ينعكس على هامش الربح قبل صافي الدخل؛ والتوزيعات وبرامج الأسهم والسيولة تمس التدفق النقدي مباشرة."
     },
     "sentiment": {
-     "value": "calm",
-     "label_ar": "هادئ",
-     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
+     "value": "euphoria",
+     "label_ar": "تفاؤل مفرط",
+     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ رُصدت مفردات حماسية توحي بتفاؤل مرتفع."
     }
    },
    "fundamental_origin": "rules",
-   "first_seen_utc": "2026-12-27T14:20:35Z",
-   "brief_ar": "خبر من الاقتصادية (عبر Google News – الاقتصادية) بتاريخ الأحد 27 ديسمبر يتعلق بـقطاعات الأسمنت، الشركات الصغيرة ضمن السوق السعودية. التصنيف الآلي للإشارة: إيجابي على الأرجح (درجة الثقة 2 من 3). قد يستفيد: الأسمنت.",
+   "first_seen_utc": "2026-12-27T14:54:51Z",
+   "brief_ar": "خبر من Yahoo Finance – Headlines بتاريخ الأحد 27 ديسمبر يتعلق بـقطاعات البنوك، العقار، الشركات الصغيرة ضمن السوق الأمريكية. التصنيف الآلي للإشارة: إيجابي على الأرجح (درجة الثقة 3 من 3). قد يستفيد: الراجحي (1120) والبنوك؛ وقد يتأثر سلبًا: العقار والشركات المثقلة بالديون.",
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 3.5,
+   "age_hours": 0.3,
    "is_today": true
   },
   {
-   "title": "\"بوبا العربية\" تحصل على موافقة هيئة التأمين لتسويق منتج \"التأشيرة التعليمية\" - مباشر",
-   "link": "https://news.google.com/rss/articles/CBMizwRBVV95cUxONTFRZml2aDhFRF9BaEJjOXd5WTZqV19MT2RvQi1FdURZejZUMDEtaEp2SVJtMUs1aDBESndLbUlsc1FzQW1tcW5aM1gyY2NycW9Nd1ptTUlBUERxaDVSbElMSjZzSTVQZDExQjJtX1dXYlc2cC1yQW5WbHRNOXRsb1BnUUFvWHVDaXdzVkpLcEVHMkpZU3NyVnZTU0RFbWhwUnRJLTlGSk5XYnlHX0tFYTlQNzA4RExVZlNyaWxaanBTazhNUHJHR01EWGlpQXN6UXVEWTlDNDBUUW84VTl1Smh6NW1aY2xOSTFtVmJsMENlNUlrWXFiMFlQQTFfZUhFUkR0UnZ0Q2lGNkdkb2wxRGxSamhoUnRBVV9HLUduUHV4SUJ2bE9LTk5pWXVFcXJnRzRBeWlmbzFXMF9renFsSnRrbWtCZUZXZTQzUnFINS05YVpyM2psYmx1SUxKLVM3Q2RSblRaZ25IcFpyRUszcnp5MUxJdlhIeUNOblVla2VzWmVKNWczSXdicW53M1hsVVN4RGFDMXZ6VDVON0Uyek85TGlNNmMwSHIwUDVyLXgzYnFsOTktcGVTbzNOMHl2RjF1R2NUQXhSMkhSM3Z0QlJ6cjIwTnlaNkcwUW80U2lOdmgyc2JPdGJZazZzMzUxZ19Oc1cxN3MyOEpNZ0dmTVU0Y21JWXVBbDFPcTE3TTJHR2prN2pRWE02OVBBckNSM3Q1WXZFRThsUURxNGEtZFp5bVJ6cktDRkw4UDg4U1k3WUZVWUhSUE1EM0Q2ZFU?oc=5",
-   "source": "مباشر (عبر Google News – مباشر السعودية)",
-   "published_utc": "2026-12-27T10:41:48Z",
-   "published_riyadh": "2026-12-27 13:41:48",
+   "title": "Apple (NASDAQ: AAPL) Holiday Returns Come With Hidden Financial Traps That Gift Recipients Should Know Now - Foreign Policy Journal",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa0FXWHdoTmFaZ0gxU2tRWndmQ2dIaUlFbFlXV2VSc2FyWmY0S1E4TFA2N3BsaEM0cmMxYkVlb0xkR1UyTzd1ZF94UWgtVHE4bmJ6b1BfYkQ2Qkw5TEEwWjdVZ2d2WjI5aVU1R3FwV2RKbExkMnh4bHd1TkxNbGZfVHVzdldSNUpaWEloWGJwNjQzaTJaM3Z5U3JBZXdLUE5ZaVVLRy12Qm5uNHRSQlZHUkNsSTFRYnRac2tyOTJlS05kdDJkRXozbjJReXhjN05fVU10QXVCSVBIazVteVdEcElYajU1bzg?oc=5",
+   "source": "Foreign Policy Journal (عبر Google News – S&P Nasdaq Dow)",
+   "published_utc": "2026-12-27T14:27:00Z",
+   "published_riyadh": "2026-12-27 17:27:00",
    "precision": "second",
-   "fetched_at_utc": "2026-12-27T14:20:10Z",
-   "lang": "ar",
-   "priority": 1,
-   "relevance": 0.7,
-   "raw_published": "Sun, 27 Dec 2026 10:41:48 GMT",
-   "id": "ef70020de7d0",
-   "market": "sa",
+   "fetched_at_utc": "2026-12-27T14:54:32Z",
+   "lang": "en",
+   "priority": 3,
+   "relevance": 0.55,
+   "raw_published": "Sun, 27 Dec 2026 14:27:00 GMT",
+   "market_hint": "us",
+   "id": "7dfaa940ff4d",
+   "market": "us",
    "signal": "mix",
    "tickers": [
     {
-     "code": "8210",
-     "name_ar": "بوبا العربية",
-     "market": "sa"
+     "code": "AAPL",
+     "name_ar": "أبل",
+     "market": "us"
     }
    ],
    "beneficiary": {
-    "name": "التأمين",
-    "why": "أعلى أثر إيجابي بحسب القواعد"
+    "name": "—",
+    "why": "لا يوجد مستفيد واضح"
    },
    "hurt": {
     "name": "—",
@@ -3895,7 +3915,7 @@
     "energy": 0,
     "banks": 0,
     "petrochem": 0,
-    "insurance": 1,
+    "insurance": 0,
     "transport": 0,
     "realestate": 0,
     "cement": 0,
@@ -3906,13 +3926,11 @@
     "retail": 0,
     "food": 0,
     "utilities": 0,
-    "why": "خبر يخص قطاع التأمين"
+    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
    },
-   "impact_market": "sa",
-   "cf": 2,
-   "rules": [
-    "insurance_sector"
-   ],
+   "impact_market": "us",
+   "cf": 1,
+   "rules": [],
    "analysis": "rules",
    "fundamental": {
     "scope": {
@@ -3921,10 +3939,10 @@
      "note_ar": "خبر يخص شركة بعينها: أرباح أو إدارة أو استحواذ أو عقود."
     },
     "credibility": {
-     "tier": "B",
+     "tier": "C",
      "kind": "خبر",
-     "label_ar": "وكالة موثوقة · خبر",
-     "note_ar": "وكالة أو صحيفة اقتصادية موثوقة تنقل الخبر، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
+     "label_ar": "مصدر غير مصنّف · خبر",
+     "note_ar": "مصدر غير مصنّف أو مجمّع فقط، ويُستحسن التثبت من الأصل، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
     },
     "expectations": {
      "value": "unknown",
@@ -3948,12 +3966,102 @@
     }
    },
    "fundamental_origin": "rules",
-   "first_seen_utc": "2026-12-27T14:20:35Z",
-   "brief_ar": "خبر من مباشر (عبر Google News – مباشر السعودية) بتاريخ الأحد 27 ديسمبر يتعلق بـشركة بوبا العربية (8210) ضمن السوق السعودية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 2 من 3). قد يستفيد: التأمين.",
+   "first_seen_utc": "2026-12-27T14:54:51Z",
+   "brief_ar": "خبر من Foreign Policy Journal (عبر Google News – S&P Nasdaq Dow) بتاريخ الأحد 27 ديسمبر يتعلق بـشركة أبل (AAPL) ضمن السوق الأمريكية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 3.6,
+   "age_hours": 0.5,
+   "is_today": true
+  },
+  {
+   "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+   "link": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+   "source": "CNBC – Top News",
+   "published_utc": "2026-12-27T14:17:41Z",
+   "published_riyadh": "2026-12-27 17:17:41",
+   "precision": "second",
+   "fetched_at_utc": "2026-12-27T14:54:32Z",
+   "lang": "en",
+   "priority": 3,
+   "relevance": 0.85,
+   "raw_published": "Sun, 27 Dec 2026 14:17:41 GMT",
+   "market_hint": "us",
+   "id": "6822d612f8e2",
+   "market": "us",
+   "signal": "mix",
+   "tickers": [],
+   "beneficiary": {
+    "name": "التقنية",
+    "why": "أعلى أثر إيجابي بحسب القواعد"
+   },
+   "hurt": {
+    "name": "—",
+    "why": "لا يوجد متضرر واضح"
+   },
+   "impact": {
+    "energy": 0,
+    "banks": 0,
+    "petrochem": 0,
+    "insurance": 0,
+    "transport": 0,
+    "realestate": 0,
+    "cement": 0,
+    "tech": 1,
+    "smallcaps": 0,
+    "telecom": 0,
+    "health": 0,
+    "retail": 0,
+    "food": 0,
+    "utilities": 0,
+    "why": "خبر يخص قطاع أشباه الموصلات الأمريكي"
+   },
+   "impact_market": "us",
+   "cf": 1,
+   "rules": [
+    "us_semis"
+   ],
+   "analysis": "rules",
+   "fundamental": {
+    "scope": {
+     "value": "sector",
+     "label_ar": "قطاعي",
+     "note_ar": "خبر يمس صناعة محددة أكثر من بقية السوق."
+    },
+    "credibility": {
+     "tier": "B",
+     "kind": "خبر",
+     "label_ar": "وكالة موثوقة · خبر",
+     "note_ar": "وكالة أو صحيفة اقتصادية موثوقة تنقل الخبر، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
+    },
+    "expectations": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
+    },
+    "horizon": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
+    },
+    "financials": {
+     "lines": [],
+     "label_ar": "لم يُحدَّد بند مالي آليًا",
+     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
+    },
+    "sentiment": {
+     "value": "euphoria",
+     "label_ar": "تفاؤل مفرط",
+     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ رُصدت مفردات حماسية توحي بتفاؤل مرتفع."
+    }
+   },
+   "fundamental_origin": "rules",
+   "first_seen_utc": "2026-12-27T14:54:51Z",
+   "brief_ar": "خبر من CNBC – Top News بتاريخ الأحد 27 ديسمبر يتعلق بـقطاع التقنية ضمن السوق الأمريكية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). قد يستفيد: التقنية.",
+   "brief_origin": "template",
+   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
+   "day_local": "2026-12-27",
+   "age_hours": 0.6,
    "is_today": true
   },
   {
@@ -4041,7 +4149,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.3,
+   "age_hours": 0.9,
    "is_today": true
   },
   {
@@ -4129,7 +4237,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.3,
+   "age_hours": 0.9,
    "is_today": true
   },
   {
@@ -4217,7 +4325,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.3,
+   "age_hours": 0.9,
    "is_today": true
   },
   {
@@ -4305,7 +4413,97 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.3,
+   "age_hours": 0.9,
+   "is_today": true
+  },
+  {
+   "title": "Franco-Nevada Q3: Revenue Up 13% on Higher Prices - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WVGxENHBlQlBlZzFxbUJTVVBHRHI1bzVwYWYwaXktRkFkSnFDNUpSa2tuSjB1cDFKMVo4aVJCQWs1dWpETXJWOGlqNWpZM3hCRE5TVU1zd2hiS2lOOUxLMl9yRlhUU0prSXhGODI0cVhvQi1TRTR0ZUJZQUZtdw?oc=5",
+   "source": "Nasdaq (عبر Google News – S&P Nasdaq Dow)",
+   "published_utc": "2026-12-27T13:59:00Z",
+   "published_riyadh": "2026-12-27 16:59:00",
+   "precision": "second",
+   "fetched_at_utc": "2026-12-27T14:54:32Z",
+   "lang": "en",
+   "priority": 3,
+   "relevance": 0.7,
+   "raw_published": "Sun, 27 Dec 2026 13:59:00 GMT",
+   "market_hint": "us",
+   "id": "c8a4206ead2a",
+   "market": "us",
+   "signal": "mix",
+   "tickers": [],
+   "beneficiary": {
+    "name": "—",
+    "why": "لا يوجد مستفيد واضح"
+   },
+   "hurt": {
+    "name": "—",
+    "why": "لا يوجد متضرر واضح"
+   },
+   "impact": {
+    "energy": 0,
+    "banks": 0,
+    "petrochem": 0,
+    "insurance": 0,
+    "transport": 0,
+    "realestate": 0,
+    "cement": 0,
+    "tech": 0,
+    "smallcaps": 0,
+    "telecom": 0,
+    "health": 0,
+    "retail": 0,
+    "food": 0,
+    "utilities": 0,
+    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
+   },
+   "impact_market": "us",
+   "cf": 1,
+   "rules": [],
+   "analysis": "rules",
+   "fundamental": {
+    "scope": {
+     "value": "micro",
+     "label_ar": "خاص بالشركة",
+     "note_ar": "خبر يخص شركة بعينها: أرباح أو إدارة أو استحواذ أو عقود."
+    },
+    "credibility": {
+     "tier": "C",
+     "kind": "خبر",
+     "label_ar": "مصدر غير مصنّف · خبر",
+     "note_ar": "مصدر غير مصنّف أو مجمّع فقط، ويُستحسن التثبت من الأصل، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
+    },
+    "expectations": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
+    },
+    "horizon": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
+    },
+    "financials": {
+     "lines": [
+      "revenue"
+     ],
+     "label_ar": "الإيرادات",
+     "note_ar": "أخبار العقود والمبيعات والطلب تنعكس أولًا على بند الإيرادات."
+    },
+    "sentiment": {
+     "value": "calm",
+     "label_ar": "هادئ",
+     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
+    }
+   },
+   "fundamental_origin": "rules",
+   "first_seen_utc": "2026-12-27T14:54:51Z",
+   "brief_ar": "خبر من Nasdaq (عبر Google News – S&P Nasdaq Dow) بتاريخ الأحد 27 ديسمبر يخص السوق الأمريكية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
+   "brief_origin": "template",
+   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
+   "day_local": "2026-12-27",
+   "age_hours": 0.9,
    "is_today": true
   },
   {
@@ -4393,7 +4591,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.7,
+   "age_hours": 1.2,
    "is_today": true
   },
   {
@@ -4486,7 +4684,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.7,
+   "age_hours": 1.3,
    "is_today": true
   },
   {
@@ -4576,7 +4774,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.8,
+   "age_hours": 1.3,
    "is_today": true
   },
   {
@@ -4664,7 +4862,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.8,
+   "age_hours": 1.3,
    "is_today": true
   },
   {
@@ -4758,7 +4956,97 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.8,
+   "age_hours": 1.4,
+   "is_today": true
+  },
+  {
+   "title": "Can Nike stock rise on most days and still fall for NYSE:NKE by chanceuponatrade - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdzdfbE9lejhwQUZra2FRbU5UdnQ4ckxHLVBUWUxlREhzMUNjVFYyOEk5dU5LaEdPU1I2dGZWX0FTTXF3S3VDR0FXUFk0SzNtZXBqcnk5bXU3Y29lUUJyREZKakxlU051am50TXhuYXdYd0FfQ1VvVnpULW5ObzE2aU9tTTUzT3F0REttX3IxWDJCbHNCTGZQZTdmOA?oc=5",
+   "source": "TradingView (عبر Google News – Earnings)",
+   "published_utc": "2026-12-27T13:29:26Z",
+   "published_riyadh": "2026-12-27 16:29:26",
+   "precision": "second",
+   "fetched_at_utc": "2026-12-27T14:54:32Z",
+   "lang": "en",
+   "priority": 3,
+   "relevance": 0.7,
+   "raw_published": "Sun, 27 Dec 2026 13:29:26 GMT",
+   "market_hint": "us",
+   "id": "b46cdfa12ae9",
+   "market": "us",
+   "signal": "mix",
+   "tickers": [],
+   "beneficiary": {
+    "name": "التجزئة",
+    "why": "أعلى أثر إيجابي بحسب القواعد"
+   },
+   "hurt": {
+    "name": "—",
+    "why": "لا يوجد متضرر واضح"
+   },
+   "impact": {
+    "energy": 0,
+    "banks": 0,
+    "petrochem": 0,
+    "insurance": 0,
+    "transport": 0,
+    "realestate": 0,
+    "cement": 0,
+    "tech": 0,
+    "smallcaps": 0,
+    "telecom": 0,
+    "health": 0,
+    "retail": 1,
+    "food": 1,
+    "utilities": 0,
+    "why": "خبر يخص الإنفاق الاستهلاكي وشركات التجزئة الأمريكية"
+   },
+   "impact_market": "us",
+   "cf": 1,
+   "rules": [
+    "us_consumer"
+   ],
+   "analysis": "rules",
+   "fundamental": {
+    "scope": {
+     "value": "sector",
+     "label_ar": "قطاعي",
+     "note_ar": "خبر يمس صناعة محددة أكثر من بقية السوق."
+    },
+    "credibility": {
+     "tier": "C",
+     "kind": "خبر",
+     "label_ar": "مصدر غير مصنّف · خبر",
+     "note_ar": "مصدر غير مصنّف أو مجمّع فقط، ويُستحسن التثبت من الأصل، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
+    },
+    "expectations": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
+    },
+    "horizon": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
+    },
+    "financials": {
+     "lines": [],
+     "label_ar": "لم يُحدَّد بند مالي آليًا",
+     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
+    },
+    "sentiment": {
+     "value": "calm",
+     "label_ar": "هادئ",
+     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
+    }
+   },
+   "fundamental_origin": "rules",
+   "first_seen_utc": "2026-12-27T14:54:51Z",
+   "brief_ar": "خبر من TradingView (عبر Google News – Earnings) بتاريخ الأحد 27 ديسمبر يتعلق بـقطاعات التجزئة، الأغذية ضمن السوق الأمريكية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). قد يستفيد: التجزئة.",
+   "brief_origin": "template",
+   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
+   "day_local": "2026-12-27",
+   "age_hours": 1.4,
    "is_today": true
   },
   {
@@ -4846,7 +5134,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.9,
+   "age_hours": 1.5,
    "is_today": true
   },
   {
@@ -4938,7 +5226,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.0,
+   "age_hours": 1.5,
    "is_today": true
   },
   {
@@ -5028,7 +5316,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.0,
+   "age_hours": 1.6,
    "is_today": true
   },
   {
@@ -5116,7 +5404,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.5,
+   "age_hours": 2.1,
    "is_today": true
   },
   {
@@ -5204,7 +5492,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.7,
+   "age_hours": 2.2,
    "is_today": true
   },
   {
@@ -5292,7 +5580,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.7,
+   "age_hours": 2.2,
    "is_today": true
   },
   {
@@ -5382,7 +5670,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.7,
+   "age_hours": 2.3,
    "is_today": true
   },
   {
@@ -5474,7 +5762,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 2.0,
+   "age_hours": 2.6,
    "is_today": true
   },
   {
@@ -5562,7 +5850,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 2.1,
+   "age_hours": 2.6,
    "is_today": true
   },
   {
@@ -5650,7 +5938,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 2.2,
+   "age_hours": 2.8,
    "is_today": true
   },
   {
@@ -5744,7 +6032,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 2.2,
+   "age_hours": 2.8,
    "is_today": true
   },
   {
@@ -5832,7 +6120,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 2.3,
+   "age_hours": 2.9,
    "is_today": true
   },
   {
@@ -5920,7 +6208,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 2.3,
+   "age_hours": 2.9,
    "is_today": true
   },
   {
@@ -6010,7 +6298,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 2.3,
+   "age_hours": 2.9,
    "is_today": true
   },
   {
@@ -6098,7 +6386,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 2.3,
+   "age_hours": 2.9,
    "is_today": true
   },
   {
@@ -6186,7 +6474,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 2.3,
+   "age_hours": 2.9,
    "is_today": true
   },
   {
@@ -6274,7 +6562,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 2.4,
+   "age_hours": 3.0,
    "is_today": true
   },
   {
@@ -6365,7 +6653,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 2.4,
+   "age_hours": 3.0,
    "is_today": true
   },
   {
@@ -6457,7 +6745,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 2.7,
+   "age_hours": 3.2,
    "is_today": true
   },
   {
@@ -6553,7 +6841,97 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 2.7,
+   "age_hours": 3.2,
+   "is_today": true
+  },
+  {
+   "title": "100% of Wall Street Analysts Agree: This AI Stock Is a Buy Heading Into 2027 - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa29qYnhRVVZLdFA3UHZYY0YwRDdrcDNhYmNDUmJ5eEhVdEhreGtYeENQcHBBN0pKRTZkMnNPanRDa0xVSGZyTFEyU3ZLSkV4Q3I3ODFwdlFpSm83NkM4cEpZbUI0c1ozZk5JZURjSXY2LURkdDVTN1hfRHhBV2tZQVd6ZUktZWNBNVpFWkpaSzhvQQ?oc=5",
+   "source": "Nasdaq (عبر Google News – Wall Street)",
+   "published_utc": "2026-12-27T11:40:00Z",
+   "published_riyadh": "2026-12-27 14:40:00",
+   "precision": "second",
+   "fetched_at_utc": "2026-12-27T14:54:32Z",
+   "lang": "en",
+   "priority": 3,
+   "relevance": 1.0,
+   "raw_published": "Sun, 27 Dec 2026 11:40:00 GMT",
+   "market_hint": "us",
+   "id": "ab13dc1e7aa7",
+   "market": "us",
+   "signal": "pos",
+   "tickers": [],
+   "beneficiary": {
+    "name": "التقنية",
+    "why": "أعلى أثر إيجابي بحسب القواعد"
+   },
+   "hurt": {
+    "name": "—",
+    "why": "لا يوجد متضرر واضح"
+   },
+   "impact": {
+    "energy": 0,
+    "banks": 0,
+    "petrochem": 0,
+    "insurance": 0,
+    "transport": 0,
+    "realestate": 0,
+    "cement": 0,
+    "tech": 1,
+    "smallcaps": 0,
+    "telecom": 1,
+    "health": 0,
+    "retail": 0,
+    "food": 0,
+    "utilities": 0,
+    "why": "الاستثمار في التقنية والذكاء الاصطناعي يدعم شركات التقنية والاتصالات"
+   },
+   "impact_market": "us",
+   "cf": 1,
+   "rules": [
+    "tech_sector"
+   ],
+   "analysis": "rules",
+   "fundamental": {
+    "scope": {
+     "value": "sector",
+     "label_ar": "قطاعي",
+     "note_ar": "خبر يمس صناعة محددة أكثر من بقية السوق."
+    },
+    "credibility": {
+     "tier": "C",
+     "kind": "رأي/تحليل",
+     "label_ar": "مصدر غير مصنّف · رأي/تحليل",
+     "note_ar": "مصدر غير مصنّف أو مجمّع فقط، ويُستحسن التثبت من الأصل، والمادة تحمل علامات رأي أو تحليل أو توقع؛ يُفصل بين الحقيقة والرأي."
+    },
+    "expectations": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
+    },
+    "horizon": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
+    },
+    "financials": {
+     "lines": [],
+     "label_ar": "لم يُحدَّد بند مالي آليًا",
+     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
+    },
+    "sentiment": {
+     "value": "calm",
+     "label_ar": "هادئ",
+     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
+    }
+   },
+   "fundamental_origin": "rules",
+   "first_seen_utc": "2026-12-27T14:54:51Z",
+   "brief_ar": "خبر من Nasdaq (عبر Google News – Wall Street) بتاريخ الأحد 27 ديسمبر يتعلق بـقطاعات التقنية، الاتصالات ضمن السوق الأمريكية. التصنيف الآلي للإشارة: إيجابي على الأرجح (درجة الثقة 1 من 3). قد يستفيد: التقنية.",
+   "brief_origin": "template",
+   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
+   "day_local": "2026-12-27",
+   "age_hours": 3.2,
    "is_today": true
   },
   {
@@ -6643,7 +7021,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 3.0,
+   "age_hours": 3.6,
    "is_today": true
   },
   {
@@ -6733,7 +7111,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 3.2,
+   "age_hours": 3.8,
    "is_today": true
   },
   {
@@ -6823,7 +7201,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 3.3,
+   "age_hours": 3.8,
    "is_today": true
   },
   {
@@ -6913,7 +7291,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 3.3,
+   "age_hours": 3.9,
    "is_today": true
   },
   {
@@ -7001,24 +7379,23 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 3.5,
+   "age_hours": 4.1,
    "is_today": true
   },
   {
-   "title": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027",
-   "link": "1250df03-1af5-3498-9cc2-4f9188012ad3",
-   "source": "Yahoo Finance – Headlines",
-   "published_utc": "2026-12-27T10:45:02Z",
-   "published_riyadh": "2026-12-27 13:45:02",
+   "title": "معظم أسواق الأسهم الخليجية تغلق متراجعة وسط توتر المنطقة - صحيفة مال",
+   "link": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxPa0NpR3NoYmtPTG9lMlhPUUR1cURnVXVvUVBwVGQ5a1RNc19wMGV1NWpHbUl4VWtrQUZCWUpzODlvblNhcEtHUWJBOE4tQ1V2b2JjQnQ4UU94M09xT1JrQzhLcVpSRHlqV2Y2TFhSUUhjZVhzNXZ1eW1IbjdldzVmQXV5YzdFVkpPMXFieXlrYjJ5RnRjNjlUS0l1UGJmS3lYRk40eUlKeWJFZzlRUFVsM1dteXluSk5jR0hOODlUX095MTROUGJ4ZE5HSGRFU1dxLWFXVFJMRUtpMFBxamk2Q0dUSXRqTF9Pckk3WmxvTm1XUEpTX0I4N1lIZDNVSFhPN0J0QXoxQmpBZ0dna2k5UEotY1g0bGVELW5nWjliVE0wMUJiUjh3R3BkYUpEd2o3YVI3ZzdfN2g5ekN4a3ZoQVJ1U2d3TnRoVnQyaXVBWkJVV2Nab0Q2VWNJcEttOTZvOGIyZXZwZVJGWmRPNjM0c2w1dFFEaXN0b0tUYnA3czNsLTItM29saURsd1pfeHpCZ25BY05IMHpXOWl3bmJkdHRtcjFvLWdlN3JfT3ZXenptV1dMck1RZWQ5X1ZHMEZ5MkZGazY2RzJrWHN4UTQzaFZR?oc=5",
+   "source": "صحيفة مال (عبر Google News – السوق السعودية)",
+   "published_utc": "2026-12-27T14:20:47Z",
+   "published_riyadh": "2026-12-27 17:20:47",
    "precision": "second",
-   "fetched_at_utc": "2026-12-27T14:20:10Z",
-   "lang": "en",
-   "priority": 3,
-   "relevance": 0.85,
-   "raw_published": "Sun, 27 Dec 2026 10:45:02 +0000",
-   "market_hint": "us",
-   "id": "24268f540f2a",
-   "market": "us",
+   "fetched_at_utc": "2026-12-27T14:54:32Z",
+   "lang": "ar",
+   "priority": 1,
+   "relevance": 0.7,
+   "raw_published": "Sun, 27 Dec 2026 14:20:47 GMT",
+   "id": "0f2f7a29aab2",
+   "market": "macro",
    "signal": "mix",
    "tickers": [],
    "beneficiary": {
@@ -7046,183 +7423,7 @@
     "utilities": 0,
     "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
    },
-   "impact_market": "us",
-   "cf": 1,
-   "rules": [],
-   "analysis": "rules",
-   "fundamental": {
-    "scope": {
-     "value": "macro",
-     "label_ar": "كلّي",
-     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
-    },
-    "credibility": {
-     "tier": "B",
-     "kind": "رأي/تحليل",
-     "label_ar": "وكالة موثوقة · رأي/تحليل",
-     "note_ar": "وكالة أو صحيفة اقتصادية موثوقة تنقل الخبر، والمادة تحمل علامات رأي أو تحليل أو توقع؛ يُفصل بين الحقيقة والرأي."
-    },
-    "expectations": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
-    },
-    "horizon": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
-    },
-    "financials": {
-     "lines": [],
-     "label_ar": "لم يُحدَّد بند مالي آليًا",
-     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
-    },
-    "sentiment": {
-     "value": "calm",
-     "label_ar": "هادئ",
-     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
-    }
-   },
-   "fundamental_origin": "rules",
-   "first_seen_utc": "2026-12-27T14:20:35Z",
-   "brief_ar": "خبر من Yahoo Finance – Headlines بتاريخ الأحد 27 ديسمبر يخص السوق الأمريكية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
-   "brief_origin": "template",
-   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
-   "day_local": "2026-12-27",
-   "age_hours": 3.6,
-   "is_today": true
-  },
-  {
-   "title": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027 - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaHJIUjN3M0FRLVUtOHVuQWkzbkxfWGpBZjhuc05SdlptdnZNdlVkTXpNUS02TTRDcE9RNGNEamw5SF9MSWc3RnFjblE1VzJTMFg0Zy1IRWJCY01GZ2xtRWVpRkVVYkVsNmV3RllLYzBiaDdGekhuZVc0UjFObjM4MDZVZVExUQ?oc=5",
-   "source": "Nasdaq (عبر Google News – S&P Nasdaq Dow)",
-   "published_utc": "2026-12-27T10:45:00Z",
-   "published_riyadh": "2026-12-27 13:45:00",
-   "precision": "second",
-   "fetched_at_utc": "2026-12-27T14:20:10Z",
-   "lang": "en",
-   "priority": 3,
-   "relevance": 1.0,
-   "raw_published": "Sun, 27 Dec 2026 10:45:00 GMT",
-   "market_hint": "us",
-   "id": "b5176ed1f4b4",
-   "market": "us",
-   "signal": "mix",
-   "tickers": [],
-   "beneficiary": {
-    "name": "—",
-    "why": "لا يوجد مستفيد واضح"
-   },
-   "hurt": {
-    "name": "—",
-    "why": "لا يوجد متضرر واضح"
-   },
-   "impact": {
-    "energy": 0,
-    "banks": 0,
-    "petrochem": 0,
-    "insurance": 0,
-    "transport": 0,
-    "realestate": 0,
-    "cement": 0,
-    "tech": 0,
-    "smallcaps": 0,
-    "telecom": 0,
-    "health": 0,
-    "retail": 0,
-    "food": 0,
-    "utilities": 0,
-    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
-   },
-   "impact_market": "us",
-   "cf": 1,
-   "rules": [],
-   "analysis": "rules",
-   "fundamental": {
-    "scope": {
-     "value": "macro",
-     "label_ar": "كلّي",
-     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
-    },
-    "credibility": {
-     "tier": "C",
-     "kind": "خبر",
-     "label_ar": "مصدر غير مصنّف · خبر",
-     "note_ar": "مصدر غير مصنّف أو مجمّع فقط، ويُستحسن التثبت من الأصل، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
-    },
-    "expectations": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
-    },
-    "horizon": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
-    },
-    "financials": {
-     "lines": [],
-     "label_ar": "لم يُحدَّد بند مالي آليًا",
-     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
-    },
-    "sentiment": {
-     "value": "calm",
-     "label_ar": "هادئ",
-     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
-    }
-   },
-   "fundamental_origin": "rules",
-   "first_seen_utc": "2026-12-27T14:20:35Z",
-   "brief_ar": "خبر من Nasdaq (عبر Google News – S&P Nasdaq Dow) بتاريخ الأحد 27 ديسمبر يخص السوق الأمريكية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
-   "brief_origin": "template",
-   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
-   "day_local": "2026-12-27",
-   "age_hours": 3.6,
-   "is_today": true
-  },
-  {
-   "title": "Luxury’s Hottest Growth Trend Is Off-Limits to Investors",
-   "link": "WP-WSJ-0004165502",
-   "source": "WSJ – Markets",
-   "published_utc": "2026-12-27T10:30:00Z",
-   "published_riyadh": "2026-12-27 13:30:00",
-   "precision": "second",
-   "fetched_at_utc": "2026-12-27T14:20:10Z",
-   "lang": "en",
-   "priority": 3,
-   "relevance": 0.55,
-   "raw_published": "Sun, 27 Dec 2026 10:30:00 GMT",
-   "market_hint": "us",
-   "id": "00e4b162c334",
-   "market": "us",
-   "signal": "mix",
-   "tickers": [],
-   "beneficiary": {
-    "name": "—",
-    "why": "لا يوجد مستفيد واضح"
-   },
-   "hurt": {
-    "name": "—",
-    "why": "لا يوجد متضرر واضح"
-   },
-   "impact": {
-    "energy": 0,
-    "banks": 0,
-    "petrochem": 0,
-    "insurance": 0,
-    "transport": 0,
-    "realestate": 0,
-    "cement": 0,
-    "tech": 0,
-    "smallcaps": 0,
-    "telecom": 0,
-    "health": 0,
-    "retail": 0,
-    "food": 0,
-    "utilities": 0,
-    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
-   },
-   "impact_market": "us",
+   "impact_market": "both",
    "cf": 1,
    "rules": [],
    "analysis": "rules",
@@ -7249,293 +7450,23 @@
      "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
     },
     "financials": {
-     "lines": [
-      "revenue"
-     ],
-     "label_ar": "الإيرادات",
-     "note_ar": "أخبار العقود والمبيعات والطلب تنعكس أولًا على بند الإيرادات."
-    },
-    "sentiment": {
-     "value": "calm",
-     "label_ar": "هادئ",
-     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
-    }
-   },
-   "fundamental_origin": "rules",
-   "first_seen_utc": "2026-12-27T14:20:35Z",
-   "brief_ar": "خبر من WSJ – Markets بتاريخ الأحد 27 ديسمبر يخص السوق الأمريكية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
-   "brief_origin": "template",
-   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
-   "day_local": "2026-12-27",
-   "age_hours": 3.8,
-   "is_today": true
-  },
-  {
-   "title": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQXzZnUzNGZ1pSa3JKZnVHN2JBMVFaZDY3azdoWlFtYmoyUVlib3gxaXlLM1RPRVJXcDFTQW56a0tKdWM5ZDJ0bnlSLWpmNHUxcU5MSXB3dDVCNFE1SXpyYkhfVzBMYzhtZ19mUi1jRUNETW9tZXFLRzQ3Rm5mLTNPeldiX09TNGZZVXpFQWRFbm1lVjlJaHNaU2ZEWU90UQ?oc=5",
-   "source": "The Motley Fool (عبر Google News – S&P Nasdaq Dow)",
-   "published_utc": "2026-12-27T10:25:02Z",
-   "published_riyadh": "2026-12-27 13:25:02",
-   "precision": "second",
-   "fetched_at_utc": "2026-12-27T14:20:10Z",
-   "lang": "en",
-   "priority": 3,
-   "relevance": 0.85,
-   "raw_published": "Sun, 27 Dec 2026 10:25:02 GMT",
-   "market_hint": "us",
-   "id": "7544b1d34ffd",
-   "market": "us",
-   "signal": "mix",
-   "tickers": [],
-   "beneficiary": {
-    "name": "—",
-    "why": "لا يوجد مستفيد واضح"
-   },
-   "hurt": {
-    "name": "—",
-    "why": "لا يوجد متضرر واضح"
-   },
-   "impact": {
-    "energy": 0,
-    "banks": 0,
-    "petrochem": 0,
-    "insurance": 0,
-    "transport": 0,
-    "realestate": 0,
-    "cement": 0,
-    "tech": 0,
-    "smallcaps": 0,
-    "telecom": 0,
-    "health": 0,
-    "retail": 0,
-    "food": 0,
-    "utilities": 0,
-    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
-   },
-   "impact_market": "us",
-   "cf": 1,
-   "rules": [],
-   "analysis": "rules",
-   "fundamental": {
-    "scope": {
-     "value": "macro",
-     "label_ar": "كلّي",
-     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
-    },
-    "credibility": {
-     "tier": "C",
-     "kind": "خبر",
-     "label_ar": "مصدر غير مصنّف · خبر",
-     "note_ar": "مصدر غير مصنّف أو مجمّع فقط، ويُستحسن التثبت من الأصل، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
-    },
-    "expectations": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
-    },
-    "horizon": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
-    },
-    "financials": {
      "lines": [],
      "label_ar": "لم يُحدَّد بند مالي آليًا",
      "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
     },
     "sentiment": {
-     "value": "calm",
-     "label_ar": "هادئ",
-     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
+     "value": "panic",
+     "label_ar": "ذعر جماعي",
+     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ رُصدت مفردات حادة توحي بموجة خوف."
     }
    },
    "fundamental_origin": "rules",
-   "first_seen_utc": "2026-12-27T14:20:35Z",
-   "brief_ar": "خبر من The Motley Fool (عبر Google News – S&P Nasdaq Dow) بتاريخ الأحد 27 ديسمبر يخص السوق الأمريكية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
+   "first_seen_utc": "2026-12-27T14:54:51Z",
+   "brief_ar": "خبر من صحيفة مال (عبر Google News – السوق السعودية) بتاريخ الأحد 27 ديسمبر يخص الاقتصاد الكلي والسلع. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 3.9,
-   "is_today": true
-  },
-  {
-   "title": "Wall Street investors eye Fed minutes to close out volatile US stocks year - Khaleej Times",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOamI1NVVUbjU5Z0Zvem1qQktEazZudllhZWZ5SEpLNTBrUnlWVk4wMnRjRmFhem13QTVES3ZpT1FtTGtiMnRJQWRxMmxLQ0pBQlluMjkxeVp0SWlOYXRvcXdfSmxIRjFjal9fOE1iSDd3MXhzbkZmRmNsMEUxWnBHb194UTMzWkczZVBoUE9yRjRwal9XSXM2ZURqVVd6UlJLc20yazRINXl2X2R5T0JIRHVB0gG6AUFVX3lxTE9YNjJfTW5fUmpuV3lmVHZMemQ3TENwU2VDOGQxemN5NWxqQUVSQWNYbjZoSzloMGRsTnppR05JeElMd1JvdGdlUE1xTVMwc0lhWl9ydmllOTFKa0hOYXJfY3Mxd1lFRko4Y3FxbFpFeGJycWZsT1ZUUnhpU1dxUHRZRG90cHZMTkJSa0FDOGo5TUFkYnUxLVRBaDNJbXpPU25aT29mdDhaNE9xaXp3TFprM2MzWTRuOWYxUQ?oc=5",
-   "source": "Khaleej Times (عبر Google News – Wall Street)",
-   "published_utc": "2026-12-27T10:22:23Z",
-   "published_riyadh": "2026-12-27 13:22:23",
-   "precision": "second",
-   "fetched_at_utc": "2026-12-27T14:20:10Z",
-   "lang": "en",
-   "priority": 3,
-   "relevance": 1.0,
-   "raw_published": "Sun, 27 Dec 2026 10:22:23 GMT",
-   "market_hint": "us",
-   "id": "dbc62ae9189b",
-   "market": "us",
-   "signal": "mix",
-   "tickers": [],
-   "beneficiary": {
-    "name": "—",
-    "why": "لا يوجد مستفيد واضح"
-   },
-   "hurt": {
-    "name": "—",
-    "why": "لا يوجد متضرر واضح"
-   },
-   "impact": {
-    "energy": 0,
-    "banks": 0,
-    "petrochem": 0,
-    "insurance": 0,
-    "transport": 0,
-    "realestate": 0,
-    "cement": 0,
-    "tech": 0,
-    "smallcaps": 0,
-    "telecom": 0,
-    "health": 0,
-    "retail": 0,
-    "food": 0,
-    "utilities": 0,
-    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
-   },
-   "impact_market": "us",
-   "cf": 1,
-   "rules": [],
-   "analysis": "rules",
-   "fundamental": {
-    "scope": {
-     "value": "macro",
-     "label_ar": "كلّي",
-     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
-    },
-    "credibility": {
-     "tier": "C",
-     "kind": "خبر",
-     "label_ar": "مصدر غير مصنّف · خبر",
-     "note_ar": "مصدر غير مصنّف أو مجمّع فقط، ويُستحسن التثبت من الأصل، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
-    },
-    "expectations": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
-    },
-    "horizon": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
-    },
-    "financials": {
-     "lines": [],
-     "label_ar": "لم يُحدَّد بند مالي آليًا",
-     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
-    },
-    "sentiment": {
-     "value": "calm",
-     "label_ar": "هادئ",
-     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
-    }
-   },
-   "fundamental_origin": "rules",
-   "first_seen_utc": "2026-12-27T14:20:35Z",
-   "brief_ar": "خبر من Khaleej Times (عبر Google News – Wall Street) بتاريخ الأحد 27 ديسمبر يخص السوق الأمريكية. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
-   "brief_origin": "template",
-   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
-   "day_local": "2026-12-27",
-   "age_hours": 4.0,
-   "is_today": true
-  },
-  {
-   "title": "My Top 3 Dividend ETFs for 2027 for Investors Who Want Effortless Passive Income - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYlJTOE1UQVpmbmc2N1lrb3E0NmFFYlhSaVZtSWxkLWIyemVlRmM2LVc2eXdMeGFQZHZBR1U3c2ZJS3pNNmwzc1IySkVwbGZ3UHpmR1RXSDNoMmdLdzhjWW5tNU42Q2lITzcxdl9LT1FOcnl2cFNYV2xyUmR1N0tyM1VsTXBkLU9hcEJZM2I1MVpSZmpYY2ZXT3FETzYwYmp2LUlFR1FqMA?oc=5",
-   "source": "Nasdaq (عبر Google News – S&P Nasdaq Dow)",
-   "published_utc": "2026-12-27T10:04:00Z",
-   "published_riyadh": "2026-12-27 13:04:00",
-   "precision": "second",
-   "fetched_at_utc": "2026-12-27T14:20:10Z",
-   "lang": "en",
-   "priority": 3,
-   "relevance": 0.85,
-   "raw_published": "Sun, 27 Dec 2026 10:04:00 GMT",
-   "market_hint": "us",
-   "id": "c01984aa073a",
-   "market": "us",
-   "signal": "pos",
-   "tickers": [],
-   "beneficiary": {
-    "name": "—",
-    "why": "لا يوجد مستفيد واضح"
-   },
-   "hurt": {
-    "name": "—",
-    "why": "لا يوجد متضرر واضح"
-   },
-   "impact": {
-    "energy": 0,
-    "banks": 0,
-    "petrochem": 0,
-    "insurance": 0,
-    "transport": 0,
-    "realestate": 0,
-    "cement": 0,
-    "tech": 0,
-    "smallcaps": 0,
-    "telecom": 0,
-    "health": 0,
-    "retail": 0,
-    "food": 0,
-    "utilities": 0,
-    "why": "إعلان توزيعات يدعم السهم ويجذب المستثمرين الباحثين عن العائد"
-   },
-   "impact_market": "us",
-   "cf": 2,
-   "rules": [
-    "dividend"
-   ],
-   "analysis": "rules",
-   "fundamental": {
-    "scope": {
-     "value": "micro",
-     "label_ar": "خاص بالشركة",
-     "note_ar": "خبر يخص شركة بعينها: أرباح أو إدارة أو استحواذ أو عقود."
-    },
-    "credibility": {
-     "tier": "C",
-     "kind": "خبر",
-     "label_ar": "مصدر غير مصنّف · خبر",
-     "note_ar": "مصدر غير مصنّف أو مجمّع فقط، ويُستحسن التثبت من الأصل، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
-    },
-    "expectations": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
-    },
-    "horizon": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
-    },
-    "financials": {
-     "lines": [
-      "cashflow"
-     ],
-     "label_ar": "التدفق النقدي",
-     "note_ar": "التوزيعات وبرامج الأسهم والسيولة تمس التدفق النقدي مباشرة."
-    },
-    "sentiment": {
-     "value": "calm",
-     "label_ar": "هادئ",
-     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
-    }
-   },
-   "fundamental_origin": "rules",
-   "first_seen_utc": "2026-12-27T14:20:35Z",
-   "brief_ar": "خبر من Nasdaq (عبر Google News – S&P Nasdaq Dow) بتاريخ الأحد 27 ديسمبر يخص السوق الأمريكية. التصنيف الآلي للإشارة: إيجابي على الأرجح (درجة الثقة 2 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
-   "brief_origin": "template",
-   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
-   "day_local": "2026-12-27",
-   "age_hours": 4.3,
+   "age_hours": 0.6,
    "is_today": true
   },
   {
@@ -7625,7 +7556,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 0.6,
+   "age_hours": 1.2,
    "is_today": true
   },
   {
@@ -7715,7 +7646,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.1,
+   "age_hours": 1.7,
    "is_today": true
   },
   {
@@ -7805,7 +7736,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 2.5,
+   "age_hours": 3.1,
    "is_today": true
   },
   {
@@ -7892,7 +7823,94 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 2.8,
+   "age_hours": 3.4,
+   "is_today": true
+  },
+  {
+   "title": "\"صادرات\" تعلن موعد بدء التصويت الإلكتروني على بنود الجمعية العامة - مباشر",
+   "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxOck5sdUZvOEN0WVYzbnJySkJBRzF3Q2ZPTGpfczRhLXZLdFo4OFlhaGdEUXgzUjBIRElPZzE1Z0VkUG5FbGVRSE5hUUUyOHV2c3VrYXJsRUZicnBuQmRYcnVTVlJVaVNSQkNBNzI3aHE0VkNDSXFzZnlWZ3QzaFZZRUN2SGRVV2pkNnduTE5Qa2FVSzUzTzhKSkJmWlNGOFpteGQtaHpISjVEdm16aG9jUWFFTU5yc0dkRThYR1JHNXF5ak9lU1FjSGw3QllSUElobjR4akx0QnVXRFA3VVItU2Z6YnRIbVBOWEFabjBlS2Exa3FCTGlUYkI0emtUNlRFZ1NMLVRGUEFKcUJqQ1lET1BNQWNJSnNDVHF0RHBrbWQ0UVFJbmdBVmtUUEVTUkVaVTh6Uy1XYW0wVTludWU0YzhTd1I5cEVIZXhIZ1NCWWVnWkVOcWxiRzM2cFNmZVJGWlNGX0x6OENDekNoSmFlSGlrLVg3cFZQeWZEVUFwQkpZeUJobEdKS3BLTXdyNkw2d0kycHB3eXcxRVNaSzlLWTRNbmtkc3pjSnFZV3dtR1FwXzlkLUp5RktXUGRTV0E5TUY3Tm8xTVFNV1dqbURGNi1aTFlJaXdNQ043Qjk2d3RCZDZDWGdEQV81dUVtM1ZrNVN6bTJoZXdZOThaYmY3RkVHQnlTWkxTTWgtSG5R?oc=5",
+   "source": "مباشر (عبر Google News – مباشر السعودية)",
+   "published_utc": "2026-12-27T11:17:56Z",
+   "published_riyadh": "2026-12-27 14:17:56",
+   "precision": "second",
+   "fetched_at_utc": "2026-12-27T14:54:32Z",
+   "lang": "ar",
+   "priority": 1,
+   "relevance": 0.55,
+   "raw_published": "Sun, 27 Dec 2026 11:17:56 GMT",
+   "id": "d3a889d00cd9",
+   "market": "macro",
+   "signal": "mix",
+   "tickers": [],
+   "beneficiary": {
+    "name": "—",
+    "why": "لا يوجد مستفيد واضح"
+   },
+   "hurt": {
+    "name": "—",
+    "why": "لا يوجد متضرر واضح"
+   },
+   "impact": {
+    "energy": 0,
+    "banks": 0,
+    "petrochem": 0,
+    "insurance": 0,
+    "transport": 0,
+    "realestate": 0,
+    "cement": 0,
+    "tech": 0,
+    "smallcaps": 0,
+    "telecom": 0,
+    "health": 0,
+    "retail": 0,
+    "food": 0,
+    "utilities": 0,
+    "why": "لا توجد قاعدة مطابقة؛ الأثر القطاعي محايد"
+   },
+   "impact_market": "both",
+   "cf": 1,
+   "rules": [],
+   "analysis": "rules",
+   "fundamental": {
+    "scope": {
+     "value": "macro",
+     "label_ar": "كلّي",
+     "note_ar": "خبر فائدة أو تضخم أو سلع أو سياسة اقتصادية يمس السوق كله."
+    },
+    "credibility": {
+     "tier": "A",
+     "kind": "خبر",
+     "label_ar": "مصدر رسمي · خبر",
+     "note_ar": "مصدر رسمي أو إفصاح مباشر من الجهة المعنية، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
+    },
+    "expectations": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
+    },
+    "horizon": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
+    },
+    "financials": {
+     "lines": [],
+     "label_ar": "لم يُحدَّد بند مالي آليًا",
+     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
+    },
+    "sentiment": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لم تُرصد مفردات كافية لتقدير المزاج آليًا."
+    }
+   },
+   "fundamental_origin": "rules",
+   "first_seen_utc": "2026-12-27T14:54:51Z",
+   "brief_ar": "خبر من مباشر (عبر Google News – مباشر السعودية) بتاريخ الأحد 27 ديسمبر يخص الاقتصاد الكلي والسلع. التصنيف الآلي للإشارة: مختلط أو محايد (درجة الثقة 1 من 3). لم تُحدَّد أطراف متأثرة آليًا.",
+   "brief_origin": "template",
+   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
+   "day_local": "2026-12-27",
+   "age_hours": 3.6,
    "is_today": true
   },
   {
@@ -7981,7 +7999,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 3.1,
+   "age_hours": 3.6,
    "is_today": true
   },
   {
@@ -8071,7 +8089,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 3.3,
+   "age_hours": 3.8,
    "is_today": true
   },
   {
@@ -8158,7 +8176,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 6.4,
+   "age_hours": 7.0,
    "is_today": true
   },
   {
@@ -8250,7 +8268,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 9.0,
+   "age_hours": 9.5,
    "is_today": true
   },
   {
@@ -8342,7 +8360,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 9.0,
+   "age_hours": 9.6,
    "is_today": true
   },
   {
@@ -8429,7 +8447,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 9.1,
+   "age_hours": 9.7,
    "is_today": true
   },
   {
@@ -8519,7 +8537,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 9.8,
+   "age_hours": 10.4,
    "is_today": true
   },
   {
@@ -8610,7 +8628,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 10.9,
+   "age_hours": 11.4,
    "is_today": true
   },
   {
@@ -8697,7 +8715,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 11.1,
+   "age_hours": 11.6,
    "is_today": true
   },
   {
@@ -8789,7 +8807,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 11.2,
+   "age_hours": 11.7,
    "is_today": true
   },
   {
@@ -8876,7 +8894,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 11.6,
+   "age_hours": 12.1,
    "is_today": true
   },
   {
@@ -8963,7 +8981,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 15.7,
+   "age_hours": 16.3,
    "is_today": true
   },
   {
@@ -9053,7 +9071,96 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 16.8,
+   "age_hours": 17.4,
+   "is_today": true
+  },
+  {
+   "title": "الصين تختتم تحقيقين بشأن الحواجز التجارية الأمريكية وتؤجل إعلان النتائج بعد تمديد الهدنة - صحيفة مال",
+   "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxOck9EZ1oyZlRLSVRGM2RqTFk5aDN1Y1pIYnVKMkZPd3JDNEU5UTFFazBKQ1dHV2RHOVZ2QmdITG1Ea1BjWFl6MzdnYm5ZSE5EejU4LTVCYThYcWl3eldWNkNQa0pLMVZ6MDNXTmtBdHljbWN2UmJOSEVINk96NWdURW9XLXYtUG9KS0s0cWd0VG1MaDk0V2NCSndrMGNKd0UyWXhJc1EwR0VETllHTFg4Vk9fM3l5d3l1dlB1c1ltM0ViWVEwbE5XRHV6RmItMDM0Z1VBeUhHS1BLQnN3OE9ZbHNDWDU2X2VuMl94WlNOa3Q0VFBOU3BlLWQzNDluU1NCVGRFUkJRdUxDelc5RXBjRkVpbldleWs1MUo3T1AtcW50Y2d5Wll1UGRxNFM4ejJQNHV6UzBPLTBoX0tkOUx1R2RfTEpDaENxcWlmZnJOOG9EQkN4d3JRRWpFbm81bFVpZ2lKOHVudkh4RjBqODd1X1V0eFZBckVmY1Azak9LZE50Q3FkWGFpN1ltc1JqQTlTZmJybW4xVW9tUjQ3VHFVd1h4aDR4a1VHVF93RVlKUkZudWo0aExnc3ZIa2dMWEVENjZzMzRKdGtLSU5vYTByVGNhbTBIdXhSaUxlWVVRN3Y?oc=5",
+   "source": "صحيفة مال (عبر Google News – معال)",
+   "published_utc": "2026-12-27T14:45:11Z",
+   "published_riyadh": "2026-12-27 17:45:11",
+   "precision": "second",
+   "fetched_at_utc": "2026-12-27T14:54:32Z",
+   "lang": "ar",
+   "priority": 1,
+   "relevance": 0.7,
+   "raw_published": "Sun, 27 Dec 2026 14:45:11 GMT",
+   "id": "e6c831db2d68",
+   "market": "other",
+   "signal": "pos",
+   "tickers": [],
+   "beneficiary": {
+    "name": "التأمين والنقل",
+    "why": "انخفاض المخاطر التشغيلية وأقساط الشحن"
+   },
+   "hurt": {
+    "name": "أرامكو (2222)",
+    "why": "تبخر علاوة المخاطر من سعر البرميل"
+   },
+   "impact": {
+    "energy": -1,
+    "banks": 1,
+    "petrochem": 0,
+    "insurance": 2,
+    "transport": 2,
+    "realestate": 0,
+    "cement": 0,
+    "tech": 0,
+    "smallcaps": 1,
+    "telecom": 0,
+    "health": 0,
+    "retail": 0,
+    "food": 0,
+    "utilities": 0,
+    "why": "تراجع علاوة المخاطر يخفف على التأمين والشحن ويحسن شهية المخاطرة"
+   },
+   "impact_market": "sa",
+   "cf": 2,
+   "rules": [
+    "ceasefire"
+   ],
+   "analysis": "rules",
+   "fundamental": {
+    "scope": {
+     "value": "micro",
+     "label_ar": "خاص بالشركة",
+     "note_ar": "خبر يخص شركة بعينها: أرباح أو إدارة أو استحواذ أو عقود."
+    },
+    "credibility": {
+     "tier": "B",
+     "kind": "خبر",
+     "label_ar": "وكالة موثوقة · خبر",
+     "note_ar": "وكالة أو صحيفة اقتصادية موثوقة تنقل الخبر، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
+    },
+    "expectations": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ لم تُرصد مقارنة واضحة بالتوقعات في هذا الخبر."
+    },
+    "horizon": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
+    },
+    "financials": {
+     "lines": [],
+     "label_ar": "لم يُحدَّد بند مالي آليًا",
+     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
+    },
+    "sentiment": {
+     "value": "calm",
+     "label_ar": "هادئ",
+     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
+    }
+   },
+   "fundamental_origin": "rules",
+   "first_seen_utc": "2026-12-27T14:54:51Z",
+   "brief_ar": "خبر من صحيفة مال (عبر Google News – معال) بتاريخ الأحد 27 ديسمبر يتعلق بـقطاعات التأمين، النقل، الطاقة ضمن الشأن الاقتصادي العام. التصنيف الآلي للإشارة: إيجابي على الأرجح (درجة الثقة 2 من 3). قد يستفيد: التأمين والنقل؛ وقد يتأثر سلبًا: أرامكو (2222).",
+   "brief_origin": "template",
+   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
+   "day_local": "2026-12-27",
+   "age_hours": 0.2,
    "is_today": true
   },
   {
@@ -9142,7 +9249,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.7,
+   "age_hours": 2.2,
    "is_today": true
   },
   {
@@ -9231,7 +9338,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 1.9,
+   "age_hours": 2.5,
    "is_today": true
   },
   {
@@ -9320,7 +9427,96 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 3.4,
+   "age_hours": 4.0,
+   "is_today": true
+  },
+  {
+   "title": "China Sanjiang Fine Chemicals Co Ltd (2198.HK) | Stock Price & Latest News - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNNzA0WW5RSnQ1WDNVTHdQRExaMXpBQ3JFUW9LeTVOVkpyUTRiTlU3TVZYd0pjeTVuZVhiT0FNTDdoMnRhRWx4eTRGNGlnS0h6OTgzUzhzY2F4ME1hc2NCM2c3eURHRk5CcHJsbg?oc=5",
+   "source": "Reuters (عبر Google News – Reuters Saudi)",
+   "published_utc": "2026-12-27T10:30:21Z",
+   "published_riyadh": "2026-12-27 13:30:21",
+   "precision": "second",
+   "fetched_at_utc": "2026-12-27T14:54:32Z",
+   "lang": "en",
+   "priority": 1,
+   "relevance": 0.55,
+   "raw_published": "Sun, 27 Dec 2026 10:30:21 GMT",
+   "id": "73f5ef72a37d",
+   "market": "other",
+   "signal": "neg",
+   "tickers": [],
+   "beneficiary": {
+    "name": "—",
+    "why": "لا يوجد مستفيد واضح"
+   },
+   "hurt": {
+    "name": "الشركات الصغيرة",
+    "why": "أكبر أثر سلبي بحسب القواعد"
+   },
+   "impact": {
+    "energy": 0,
+    "banks": 0,
+    "petrochem": 0,
+    "insurance": 0,
+    "transport": 0,
+    "realestate": 0,
+    "cement": 0,
+    "tech": 0,
+    "smallcaps": -1,
+    "telecom": 0,
+    "health": 0,
+    "retail": 0,
+    "food": 0,
+    "utilities": 0,
+    "why": "إجراءات تنظيمية أو عقوبات تضغط على السهم المعني"
+   },
+   "impact_market": "sa",
+   "cf": 2,
+   "rules": [
+    "regulatory_sanction"
+   ],
+   "analysis": "rules",
+   "fundamental": {
+    "scope": {
+     "value": "micro",
+     "label_ar": "خاص بالشركة",
+     "note_ar": "خبر يخص شركة بعينها: أرباح أو إدارة أو استحواذ أو عقود."
+    },
+    "credibility": {
+     "tier": "B",
+     "kind": "خبر",
+     "label_ar": "وكالة موثوقة · خبر",
+     "note_ar": "وكالة أو صحيفة اقتصادية موثوقة تنقل الخبر، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
+    },
+    "expectations": {
+     "value": "unknown",
+     "label_ar": "غير محدد آليًا",
+     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
+    },
+    "horizon": {
+     "value": "temporary",
+     "label_ar": "أثر مؤقت",
+     "note_ar": "أخبار من هذا النوع (قضايا، أعطال، غرامات، تأخير) غالبًا ما يكون أثرها محدود المدة ولا تغيّر نموذج العمل بالضرورة."
+    },
+    "financials": {
+     "lines": [],
+     "label_ar": "لم يُحدَّد بند مالي آليًا",
+     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
+    },
+    "sentiment": {
+     "value": "calm",
+     "label_ar": "هادئ",
+     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
+    }
+   },
+   "fundamental_origin": "rules",
+   "first_seen_utc": "2026-12-27T14:54:51Z",
+   "brief_ar": "خبر من Reuters (عبر Google News – Reuters Saudi) بتاريخ الأحد 27 ديسمبر يتعلق بـقطاع الشركات الصغيرة ضمن الشأن الاقتصادي العام. التصنيف الآلي للإشارة: سلبي على الأرجح (درجة الثقة 2 من 3). قد يتأثر سلبًا: الشركات الصغيرة.",
+   "brief_origin": "template",
+   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
+   "day_local": "2026-12-27",
+   "age_hours": 4.4,
    "is_today": true
   },
   {
@@ -9410,7 +9606,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 5.0,
+   "age_hours": 5.6,
    "is_today": true
   },
   {
@@ -9501,7 +9697,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 6.3,
+   "age_hours": 6.9,
    "is_today": true
   },
   {
@@ -9592,7 +9788,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 6.7,
+   "age_hours": 7.2,
    "is_today": true
   },
   {
@@ -9683,7 +9879,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 6.9,
+   "age_hours": 7.5,
    "is_today": true
   },
   {
@@ -9773,186 +9969,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-27",
-   "age_hours": 7.2,
-   "is_today": true
-  },
-  {
-   "title": "إلى أي مدى أموالك آمنة من الهجمات الإلكترونية على البنوك؟ ماذا يقول الخبراء وما ينبغي عليك فعله؟ - صحيفة مال",
-   "link": "https://news.google.com/rss/articles/CBMiywNBVV95cUxQRzVTajhIblhkUWtiTXYzaFVESnZzS0FxZzk2c244cVFndGMyT0oyaUprZW1CNkNxQ3FHYjFwLUstd3pRWGF5MDdrSzFrQ1hBa0FPWDVxdmtETHRodFZYdzZlYUVTZkZrTThsOUV5cElHYms0bHNQdEJwclJMckd2bEY2Z282QU5nRGN2Z1BacXhvY2t1U1NIM0ZHMExYejVyVmkzNVBCa2tHTEVsUkc4THdHQ2hNTXFNSHBWR2lyak9Sal9ETi1Obl95bFQ5V1lwTERsQUxlRi1CaFdidXBZRlgtdlJaQ2Q0RnhfTndXOFJ0ZXZhR2Z1QWl0WnZzZjBqSy1XSVhjblIyckttLXpfT2huMGIzZ1ZXSUtPb2h4WEZhSVh1OEllMXQ5RExRdmlEbkFCX3R3dHVBQkRsajlQb1dhYzJKeDg1WmhFRHM4M3lmQ3VWVkI4TFZFam13ZC0wNDVBRzA1emp0SVRuZ0FUYzY2QXdmRnVQZXM0WXJfZDNYcHo4Zy1vYmxtRHVLdWU2Ry1waVJYRlk0b2kxZkVPSUwwd0szMk43eEN6TWd6M0lEcXZsZENyQ2IxbUNnZjl3Q0xkMVNiUGx3VWc?oc=5",
-   "source": "صحيفة مال (عبر Google News – معال)",
-   "published_utc": "2026-12-27T05:58:04Z",
-   "published_riyadh": "2026-12-27 08:58:04",
-   "precision": "second",
-   "fetched_at_utc": "2026-12-27T14:20:10Z",
-   "lang": "ar",
-   "priority": 1,
-   "relevance": 0.55,
-   "raw_published": "Sun, 27 Dec 2026 05:58:04 GMT",
-   "id": "de4a3215a8e7",
-   "market": "other",
-   "signal": "neg",
-   "tickers": [],
-   "beneficiary": {
-    "name": "أرامكو (2222)",
-    "why": "علاوة المخاطر ترفع سعر البرميل أكثر مما يضر التوقف المؤقت"
-   },
-   "hurt": {
-    "name": "التأمين (التعاونية 8010، بوبا 8210) والبحري (4030)",
-    "why": "مطالبات حرائق ومنشآت وارتفاع مخاطر الملاحة"
-   },
-   "impact": {
-    "energy": -1,
-    "banks": 0,
-    "petrochem": -1,
-    "insurance": -3,
-    "transport": -2,
-    "realestate": 0,
-    "cement": 0,
-    "tech": 0,
-    "smallcaps": 0,
-    "telecom": 0,
-    "health": 0,
-    "retail": 0,
-    "food": 0,
-    "utilities": -1,
-    "why": "مخاطر جيوسياسية: مطالبات التأمين والحرائق، وارتفاع أقساط الشحن، وخطر تشغيلي على منشآت الطاقة، مقابل علاوة سعر في النفط · خبر يخص القطاع المصرفي"
-   },
-   "impact_market": "sa",
-   "cf": 3,
-   "rules": [
-    "attack",
-    "bank_sector"
-   ],
-   "analysis": "rules",
-   "fundamental": {
-    "scope": {
-     "value": "sector",
-     "label_ar": "قطاعي",
-     "note_ar": "خبر يمس صناعة محددة أكثر من بقية السوق."
-    },
-    "credibility": {
-     "tier": "B",
-     "kind": "رأي/تحليل",
-     "label_ar": "وكالة موثوقة · رأي/تحليل",
-     "note_ar": "وكالة أو صحيفة اقتصادية موثوقة تنقل الخبر، والمادة تحمل علامات رأي أو تحليل أو توقع؛ يُفصل بين الحقيقة والرأي."
-    },
-    "expectations": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
-    },
-    "horizon": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
-    },
-    "financials": {
-     "lines": [],
-     "label_ar": "لم يُحدَّد بند مالي آليًا",
-     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
-    },
-    "sentiment": {
-     "value": "calm",
-     "label_ar": "هادئ",
-     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
-    }
-   },
-   "fundamental_origin": "rules",
-   "first_seen_utc": "2026-12-27T14:20:35Z",
-   "brief_ar": "خبر من صحيفة مال (عبر Google News – معال) بتاريخ الأحد 27 ديسمبر يتعلق بـقطاعات التأمين، النقل، الطاقة ضمن الشأن الاقتصادي العام. التصنيف الآلي للإشارة: سلبي على الأرجح (درجة الثقة 3 من 3). قد يستفيد: أرامكو (2222)؛ وقد يتأثر سلبًا: التأمين (التعاونية 8010، بوبا 8210) والبحري (4030).",
-   "brief_origin": "template",
-   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
-   "day_local": "2026-12-27",
-   "age_hours": 8.4,
-   "is_today": true
-  },
-  {
-   "title": "عمان والإمارات القابضة تعلن عن إلغاء إدراج أسهم الشركة من سوق أبوظبي للأوراق المالية - Argaam",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VUGwxTDIzX3JRMEo3NUQ2SzdkSS1fbDVKUVhTdTlCelRNeUlxQ3l5SWRWWlQxZTQ5Nm90TmJyeXlIYk03SXkwNnhiTUtNSGVfbFJiQ0JBdmR4RmRXYlVxc0NIRlZLY1RkS0E?oc=5",
-   "source": "Argaam (عبر Google News – أرقام)",
-   "published_utc": "2026-12-27T05:51:00Z",
-   "published_riyadh": "2026-12-27 08:51:00",
-   "precision": "second",
-   "fetched_at_utc": "2026-12-27T07:54:22Z",
-   "lang": "ar",
-   "priority": 1,
-   "relevance": 1.0,
-   "raw_published": "Sun, 27 Dec 2026 05:51:00 GMT",
-   "id": "31c334edbbb9",
-   "market": "other",
-   "signal": "pos",
-   "tickers": [],
-   "beneficiary": {
-    "name": "البنوك",
-    "why": "أعلى أثر إيجابي بحسب القواعد"
-   },
-   "hurt": {
-    "name": "—",
-    "why": "لا يوجد متضرر واضح"
-   },
-   "impact": {
-    "energy": 0,
-    "banks": 1,
-    "petrochem": 0,
-    "insurance": 0,
-    "transport": 0,
-    "realestate": 0,
-    "cement": 0,
-    "tech": 0,
-    "smallcaps": 1,
-    "telecom": 0,
-    "health": 0,
-    "retail": 0,
-    "food": 0,
-    "utilities": 0,
-    "why": "الطروحات تعمق السوق وتدعم عمولات البنوك الاستثمارية، مع سحب سيولة مؤقت من الأسهم القائمة"
-   },
-   "impact_market": "sa",
-   "cf": 2,
-   "rules": [
-    "ipo"
-   ],
-   "analysis": "rules",
-   "fundamental": {
-    "scope": {
-     "value": "micro",
-     "label_ar": "خاص بالشركة",
-     "note_ar": "خبر يخص شركة بعينها: أرباح أو إدارة أو استحواذ أو عقود."
-    },
-    "credibility": {
-     "tier": "A",
-     "kind": "خبر",
-     "label_ar": "مصدر رسمي · خبر",
-     "note_ar": "مصدر رسمي أو إفصاح مباشر من الجهة المعنية، والمادة مصنفة آليًا كخبر؛ يُفصل بين الحقيقة والرأي."
-    },
-    "expectations": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "الأسواق تتفاعل مع الفجوة بين المتوقع والفعلي لا مع الرقم نفسه؛ الخبر ليس عن نتائج أو توجيهات أو بيانات اقتصادية."
-    },
-    "horizon": {
-     "value": "unknown",
-     "label_ar": "غير محدد آليًا",
-     "note_ar": "لم تُرصد إشارات كافية لتحديد مدة الأثر آليًا."
-    },
-    "financials": {
-     "lines": [],
-     "label_ar": "لم يُحدَّد بند مالي آليًا",
-     "note_ar": "لم تُرصد كلمات تربط الخبر ببند مالي محدد في القوائم."
-    },
-    "sentiment": {
-     "value": "calm",
-     "label_ar": "هادئ",
-     "note_ar": "عندما تسيطر ردود الفعل الجماعية قد تبتعد الأسعار عن القيمة مؤقتًا، وهذا وصف فقط لا أكثر؛ لغة الخبر هادئة بلا مفردات حادة."
-    }
-   },
-   "fundamental_origin": "rules",
-   "first_seen_utc": "2026-12-27T07:54:48Z",
-   "brief_ar": "خبر من Argaam (عبر Google News – أرقام) بتاريخ الأحد 27 ديسمبر يتعلق بـقطاعات البنوك، الشركات الصغيرة ضمن الشأن الاقتصادي العام. التصنيف الآلي للإشارة: إيجابي على الأرجح (درجة الثقة 2 من 3). قد يستفيد: البنوك.",
-   "brief_origin": "template",
-   "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
-   "day_local": "2026-12-27",
-   "age_hours": 8.5,
+   "age_hours": 7.8,
    "is_today": true
   },
   {
@@ -10041,7 +10058,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 17.5,
+   "age_hours": 18.1,
    "is_today": false
   },
   {
@@ -10130,7 +10147,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 17.8,
+   "age_hours": 18.4,
    "is_today": false
   },
   {
@@ -10217,7 +10234,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 17.9,
+   "age_hours": 18.4,
    "is_today": false
   },
   {
@@ -10309,7 +10326,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 17.9,
+   "age_hours": 18.5,
    "is_today": false
   },
   {
@@ -10396,7 +10413,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 17.9,
+   "age_hours": 18.5,
    "is_today": false
   },
   {
@@ -10483,7 +10500,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 18.6,
+   "age_hours": 19.1,
    "is_today": false
   },
   {
@@ -10574,7 +10591,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 18.9,
+   "age_hours": 19.5,
    "is_today": false
   },
   {
@@ -10662,7 +10679,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 19.4,
+   "age_hours": 19.9,
    "is_today": false
   },
   {
@@ -10752,7 +10769,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 21.2,
+   "age_hours": 21.7,
    "is_today": false
   },
   {
@@ -10842,7 +10859,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 21.4,
+   "age_hours": 22.0,
    "is_today": false
   },
   {
@@ -10931,7 +10948,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 22.2,
+   "age_hours": 22.7,
    "is_today": false
   },
   {
@@ -11018,7 +11035,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 25.1,
+   "age_hours": 25.7,
    "is_today": false
   },
   {
@@ -11110,7 +11127,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 25.2,
+   "age_hours": 25.8,
    "is_today": false
   },
   {
@@ -11197,7 +11214,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 26.4,
+   "age_hours": 26.9,
    "is_today": false
   },
   {
@@ -11290,7 +11307,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 26.4,
+   "age_hours": 27.0,
    "is_today": false
   },
   {
@@ -11377,7 +11394,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 26.7,
+   "age_hours": 27.2,
    "is_today": false
   },
   {
@@ -11466,7 +11483,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 27.2,
+   "age_hours": 27.8,
    "is_today": false
   },
   {
@@ -11556,7 +11573,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 27.5,
+   "age_hours": 28.0,
    "is_today": false
   },
   {
@@ -11651,7 +11668,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 27.8,
+   "age_hours": 28.4,
    "is_today": false
   },
   {
@@ -11746,7 +11763,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 28.1,
+   "age_hours": 28.6,
    "is_today": false
   },
   {
@@ -11841,7 +11858,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 28.1,
+   "age_hours": 28.6,
    "is_today": false
   },
   {
@@ -11928,7 +11945,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 28.5,
+   "age_hours": 29.1,
    "is_today": false
   },
   {
@@ -12015,7 +12032,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 29.1,
+   "age_hours": 29.7,
    "is_today": false
   },
   {
@@ -12110,7 +12127,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 29.6,
+   "age_hours": 30.2,
    "is_today": false
   },
   {
@@ -12200,7 +12217,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 29.8,
+   "age_hours": 30.4,
    "is_today": false
   },
   {
@@ -12293,7 +12310,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 29.8,
+   "age_hours": 30.4,
    "is_today": false
   },
   {
@@ -12380,7 +12397,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 29.9,
+   "age_hours": 30.5,
    "is_today": false
   },
   {
@@ -12472,7 +12489,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 30.3,
+   "age_hours": 30.8,
    "is_today": false
   },
   {
@@ -12565,7 +12582,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 32.0,
+   "age_hours": 32.6,
    "is_today": false
   },
   {
@@ -12652,7 +12669,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 32.7,
+   "age_hours": 33.2,
    "is_today": false
   },
   {
@@ -12740,7 +12757,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 17.5,
+   "age_hours": 18.1,
    "is_today": false
   },
   {
@@ -12837,7 +12854,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 17.8,
+   "age_hours": 18.4,
    "is_today": false
   },
   {
@@ -12925,7 +12942,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 18.3,
+   "age_hours": 18.8,
    "is_today": false
   },
   {
@@ -13016,7 +13033,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 18.3,
+   "age_hours": 18.9,
    "is_today": false
   },
   {
@@ -13104,7 +13121,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 18.3,
+   "age_hours": 18.9,
    "is_today": false
   },
   {
@@ -13195,7 +13212,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 18.3,
+   "age_hours": 18.9,
    "is_today": false
   },
   {
@@ -13286,7 +13303,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 18.4,
+   "age_hours": 19.0,
    "is_today": false
   },
   {
@@ -13377,7 +13394,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 18.5,
+   "age_hours": 19.1,
    "is_today": false
   },
   {
@@ -13465,7 +13482,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 18.6,
+   "age_hours": 19.2,
    "is_today": false
   },
   {
@@ -13561,7 +13578,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 18.7,
+   "age_hours": 19.3,
    "is_today": false
   },
   {
@@ -13652,7 +13669,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 18.9,
+   "age_hours": 19.4,
    "is_today": false
   },
   {
@@ -13740,7 +13757,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 18.9,
+   "age_hours": 19.4,
    "is_today": false
   },
   {
@@ -13828,7 +13845,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 18.9,
+   "age_hours": 19.4,
    "is_today": false
   },
   {
@@ -13918,7 +13935,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 18.9,
+   "age_hours": 19.5,
    "is_today": false
   },
   {
@@ -14008,7 +14025,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 18.9,
+   "age_hours": 19.5,
    "is_today": false
   },
   {
@@ -14096,7 +14113,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 19.0,
+   "age_hours": 19.6,
    "is_today": false
   },
   {
@@ -14193,7 +14210,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 19.2,
+   "age_hours": 19.8,
    "is_today": false
   },
   {
@@ -14285,7 +14302,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 19.2,
+   "age_hours": 19.8,
    "is_today": false
   },
   {
@@ -14375,7 +14392,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 19.3,
+   "age_hours": 19.8,
    "is_today": false
   },
   {
@@ -14463,7 +14480,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 19.5,
+   "age_hours": 20.1,
    "is_today": false
   },
   {
@@ -14551,7 +14568,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 17.5,
+   "age_hours": 18.1,
    "is_today": false
   },
   {
@@ -14642,7 +14659,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 17.5,
+   "age_hours": 18.1,
    "is_today": false
   },
   {
@@ -14729,7 +14746,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 19.8,
+   "age_hours": 20.4,
    "is_today": false
   },
   {
@@ -14819,7 +14836,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 20.0,
+   "age_hours": 20.6,
    "is_today": false
   },
   {
@@ -14906,7 +14923,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 21.3,
+   "age_hours": 21.8,
    "is_today": false
   },
   {
@@ -15002,7 +15019,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 21.3,
+   "age_hours": 21.9,
    "is_today": false
   },
   {
@@ -15089,7 +15106,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 21.6,
+   "age_hours": 22.2,
    "is_today": false
   },
   {
@@ -15177,7 +15194,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 22.1,
+   "age_hours": 22.7,
    "is_today": false
   },
   {
@@ -15269,7 +15286,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 17.5,
+   "age_hours": 18.1,
    "is_today": false
   },
   {
@@ -15358,7 +15375,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-26",
-   "age_hours": 24.5,
+   "age_hours": 25.1,
    "is_today": false
   },
   {
@@ -15447,7 +15464,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 41.8,
+   "age_hours": 42.3,
    "is_today": false
   },
   {
@@ -15534,7 +15551,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 41.8,
+   "age_hours": 42.3,
    "is_today": false
   },
   {
@@ -15621,7 +15638,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 42.9,
+   "age_hours": 43.5,
    "is_today": false
   },
   {
@@ -15708,7 +15725,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 44.5,
+   "age_hours": 45.1,
    "is_today": false
   },
   {
@@ -15797,7 +15814,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 44.6,
+   "age_hours": 45.1,
    "is_today": false
   },
   {
@@ -15884,7 +15901,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 44.7,
+   "age_hours": 45.3,
    "is_today": false
   },
   {
@@ -15977,7 +15994,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 44.8,
+   "age_hours": 45.3,
    "is_today": false
   },
   {
@@ -16070,7 +16087,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 44.8,
+   "age_hours": 45.3,
    "is_today": false
   },
   {
@@ -16157,7 +16174,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 44.9,
+   "age_hours": 45.5,
    "is_today": false
   },
   {
@@ -16244,7 +16261,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 45.2,
+   "age_hours": 45.8,
    "is_today": false
   },
   {
@@ -16331,7 +16348,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 45.8,
+   "age_hours": 46.4,
    "is_today": false
   },
   {
@@ -16426,7 +16443,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 46.4,
+   "age_hours": 46.9,
    "is_today": false
   },
   {
@@ -16518,7 +16535,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 46.7,
+   "age_hours": 47.3,
    "is_today": false
   },
   {
@@ -16605,7 +16622,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 46.7,
+   "age_hours": 47.3,
    "is_today": false
   },
   {
@@ -16698,7 +16715,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 46.8,
+   "age_hours": 47.3,
    "is_today": false
   },
   {
@@ -16785,7 +16802,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 46.8,
+   "age_hours": 47.3,
    "is_today": false
   },
   {
@@ -16874,7 +16891,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 47.1,
+   "age_hours": 47.7,
    "is_today": false
   },
   {
@@ -16961,7 +16978,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 47.2,
+   "age_hours": 47.8,
    "is_today": false
   },
   {
@@ -17054,7 +17071,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 47.6,
+   "age_hours": 48.2,
    "is_today": false
   },
   {
@@ -17147,7 +17164,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 47.6,
+   "age_hours": 48.2,
    "is_today": false
   },
   {
@@ -17238,7 +17255,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 47.6,
+   "age_hours": 48.2,
    "is_today": false
   },
   {
@@ -17325,7 +17342,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 47.6,
+   "age_hours": 48.2,
    "is_today": false
   },
   {
@@ -17418,7 +17435,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 47.6,
+   "age_hours": 48.2,
    "is_today": false
   },
   {
@@ -17505,7 +17522,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 47.6,
+   "age_hours": 48.2,
    "is_today": false
   },
   {
@@ -17592,7 +17609,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 47.9,
+   "age_hours": 48.5,
    "is_today": false
   },
   {
@@ -17679,7 +17696,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 47.9,
+   "age_hours": 48.5,
    "is_today": false
   },
   {
@@ -17766,7 +17783,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 48.0,
+   "age_hours": 48.5,
    "is_today": false
   },
   {
@@ -17856,7 +17873,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 48.2,
+   "age_hours": 48.8,
    "is_today": false
   },
   {
@@ -17943,7 +17960,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 48.3,
+   "age_hours": 48.9,
    "is_today": false
   },
   {
@@ -18030,7 +18047,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 48.3,
+   "age_hours": 48.9,
    "is_today": false
   },
   {
@@ -18118,7 +18135,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 41.4,
+   "age_hours": 41.9,
    "is_today": false
   },
   {
@@ -18214,7 +18231,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 41.6,
+   "age_hours": 42.2,
    "is_today": false
   },
   {
@@ -18302,7 +18319,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 41.8,
+   "age_hours": 42.4,
    "is_today": false
   },
   {
@@ -18399,7 +18416,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 41.9,
+   "age_hours": 42.4,
    "is_today": false
   },
   {
@@ -18496,7 +18513,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 41.9,
+   "age_hours": 42.4,
    "is_today": false
   },
   {
@@ -18588,7 +18605,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 42.1,
+   "age_hours": 42.6,
    "is_today": false
   },
   {
@@ -18676,7 +18693,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 42.1,
+   "age_hours": 42.6,
    "is_today": false
   },
   {
@@ -18773,7 +18790,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 42.2,
+   "age_hours": 42.8,
    "is_today": false
   },
   {
@@ -18865,7 +18882,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 42.3,
+   "age_hours": 42.8,
    "is_today": false
   },
   {
@@ -18959,7 +18976,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 42.3,
+   "age_hours": 42.8,
    "is_today": false
   },
   {
@@ -19047,7 +19064,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 42.3,
+   "age_hours": 42.8,
    "is_today": false
   },
   {
@@ -19135,7 +19152,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 42.3,
+   "age_hours": 42.9,
    "is_today": false
   },
   {
@@ -19227,7 +19244,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 42.3,
+   "age_hours": 42.9,
    "is_today": false
   },
   {
@@ -19315,7 +19332,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 42.3,
+   "age_hours": 42.9,
    "is_today": false
   },
   {
@@ -19405,7 +19422,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 42.5,
+   "age_hours": 43.1,
    "is_today": false
   },
   {
@@ -19496,7 +19513,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 42.8,
+   "age_hours": 43.4,
    "is_today": false
   },
   {
@@ -19591,7 +19608,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 42.8,
+   "age_hours": 43.4,
    "is_today": false
   },
   {
@@ -19679,7 +19696,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 42.9,
+   "age_hours": 43.5,
    "is_today": false
   },
   {
@@ -19767,7 +19784,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 43.0,
+   "age_hours": 43.6,
    "is_today": false
   },
   {
@@ -19855,7 +19872,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 43.1,
+   "age_hours": 43.7,
    "is_today": false
   },
   {
@@ -19946,7 +19963,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 41.8,
+   "age_hours": 42.4,
    "is_today": false
   },
   {
@@ -20035,7 +20052,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 42.3,
+   "age_hours": 42.9,
    "is_today": false
   },
   {
@@ -20124,7 +20141,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 43.7,
+   "age_hours": 44.2,
    "is_today": false
   },
   {
@@ -20213,7 +20230,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 43.9,
+   "age_hours": 44.5,
    "is_today": false
   },
   {
@@ -20300,7 +20317,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 43.9,
+   "age_hours": 44.5,
    "is_today": false
   },
   {
@@ -20391,7 +20408,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 44.2,
+   "age_hours": 44.7,
    "is_today": false
   },
   {
@@ -20483,7 +20500,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 45.0,
+   "age_hours": 45.6,
    "is_today": false
   },
   {
@@ -20572,7 +20589,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 45.0,
+   "age_hours": 45.6,
    "is_today": false
   },
   {
@@ -20664,7 +20681,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 44.6,
+   "age_hours": 45.1,
    "is_today": false
   },
   {
@@ -20757,7 +20774,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-25",
-   "age_hours": 44.6,
+   "age_hours": 45.1,
    "is_today": false
   },
   {
@@ -20844,7 +20861,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 65.4,
+   "age_hours": 66.0,
    "is_today": false
   },
   {
@@ -20934,7 +20951,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 65.9,
+   "age_hours": 66.4,
    "is_today": false
   },
   {
@@ -21021,7 +21038,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 65.9,
+   "age_hours": 66.5,
    "is_today": false
   },
   {
@@ -21110,7 +21127,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 66.2,
+   "age_hours": 66.8,
    "is_today": false
   },
   {
@@ -21205,7 +21222,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 66.3,
+   "age_hours": 66.9,
    "is_today": false
   },
   {
@@ -21294,7 +21311,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 66.5,
+   "age_hours": 67.0,
    "is_today": false
   },
   {
@@ -21387,7 +21404,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 67.0,
+   "age_hours": 67.5,
    "is_today": false
   },
   {
@@ -21476,7 +21493,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 67.0,
+   "age_hours": 67.5,
    "is_today": false
   },
   {
@@ -21563,7 +21580,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 67.0,
+   "age_hours": 67.5,
    "is_today": false
   },
   {
@@ -21652,7 +21669,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 67.0,
+   "age_hours": 67.5,
    "is_today": false
   },
   {
@@ -21745,7 +21762,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 67.0,
+   "age_hours": 67.5,
    "is_today": false
   },
   {
@@ -21842,7 +21859,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 67.0,
+   "age_hours": 67.5,
    "is_today": false
   },
   {
@@ -21933,7 +21950,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 67.2,
+   "age_hours": 67.7,
    "is_today": false
   },
   {
@@ -22026,7 +22043,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 67.5,
+   "age_hours": 68.1,
    "is_today": false
   },
   {
@@ -22115,7 +22132,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 67.6,
+   "age_hours": 68.1,
    "is_today": false
   },
   {
@@ -22205,7 +22222,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 67.6,
+   "age_hours": 68.2,
    "is_today": false
   },
   {
@@ -22294,7 +22311,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 68.0,
+   "age_hours": 68.6,
    "is_today": false
   },
   {
@@ -22381,7 +22398,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 68.2,
+   "age_hours": 68.8,
    "is_today": false
   },
   {
@@ -22468,7 +22485,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 68.6,
+   "age_hours": 69.1,
    "is_today": false
   },
   {
@@ -22557,7 +22574,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 68.7,
+   "age_hours": 69.3,
    "is_today": false
   },
   {
@@ -22646,7 +22663,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 69.0,
+   "age_hours": 69.6,
    "is_today": false
   },
   {
@@ -22736,7 +22753,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 69.1,
+   "age_hours": 69.6,
    "is_today": false
   },
   {
@@ -22823,7 +22840,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 69.4,
+   "age_hours": 70.0,
    "is_today": false
   },
   {
@@ -22913,7 +22930,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 69.4,
+   "age_hours": 70.0,
    "is_today": false
   },
   {
@@ -23000,7 +23017,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 69.6,
+   "age_hours": 70.1,
    "is_today": false
   },
   {
@@ -23087,7 +23104,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 69.6,
+   "age_hours": 70.1,
    "is_today": false
   },
   {
@@ -23176,7 +23193,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 69.7,
+   "age_hours": 70.3,
    "is_today": false
   },
   {
@@ -23263,7 +23280,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 69.8,
+   "age_hours": 70.3,
    "is_today": false
   },
   {
@@ -23350,7 +23367,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 69.8,
+   "age_hours": 70.4,
    "is_today": false
   },
   {
@@ -23439,7 +23456,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 69.9,
+   "age_hours": 70.5,
    "is_today": false
   },
   {
@@ -23529,7 +23546,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 65.4,
+   "age_hours": 65.9,
    "is_today": false
   },
   {
@@ -23617,7 +23634,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 65.4,
+   "age_hours": 65.9,
    "is_today": false
   },
   {
@@ -23707,7 +23724,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 65.4,
+   "age_hours": 65.9,
    "is_today": false
   },
   {
@@ -23798,7 +23815,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 65.4,
+   "age_hours": 66.0,
    "is_today": false
   },
   {
@@ -23886,7 +23903,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 65.5,
+   "age_hours": 66.1,
    "is_today": false
   },
   {
@@ -23978,7 +23995,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 65.5,
+   "age_hours": 66.1,
    "is_today": false
   },
   {
@@ -24067,7 +24084,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 65.7,
+   "age_hours": 66.2,
    "is_today": false
   },
   {
@@ -24161,7 +24178,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 65.7,
+   "age_hours": 66.3,
    "is_today": false
   },
   {
@@ -24270,7 +24287,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 65.8,
+   "age_hours": 66.3,
    "is_today": false
   },
   {
@@ -24363,7 +24380,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 66.0,
+   "age_hours": 66.6,
    "is_today": false
   },
   {
@@ -24457,7 +24474,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 66.2,
+   "age_hours": 66.7,
    "is_today": false
   },
   {
@@ -24545,7 +24562,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 66.2,
+   "age_hours": 66.7,
    "is_today": false
   },
   {
@@ -24637,7 +24654,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 66.2,
+   "age_hours": 66.8,
    "is_today": false
   },
   {
@@ -24727,7 +24744,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 66.3,
+   "age_hours": 66.8,
    "is_today": false
   },
   {
@@ -24826,7 +24843,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 66.3,
+   "age_hours": 66.9,
    "is_today": false
   },
   {
@@ -24916,7 +24933,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 66.3,
+   "age_hours": 66.9,
    "is_today": false
   },
   {
@@ -25008,7 +25025,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 66.3,
+   "age_hours": 66.9,
    "is_today": false
   },
   {
@@ -25098,7 +25115,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 66.5,
+   "age_hours": 67.0,
    "is_today": false
   },
   {
@@ -25188,7 +25205,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 66.5,
+   "age_hours": 67.1,
    "is_today": false
   },
   {
@@ -25276,7 +25293,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 66.6,
+   "age_hours": 67.2,
    "is_today": false
   },
   {
@@ -25365,7 +25382,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 65.5,
+   "age_hours": 66.1,
    "is_today": false
   },
   {
@@ -25455,7 +25472,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 65.7,
+   "age_hours": 66.3,
    "is_today": false
   },
   {
@@ -25545,7 +25562,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 66.7,
+   "age_hours": 67.3,
    "is_today": false
   },
   {
@@ -25634,7 +25651,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 67.0,
+   "age_hours": 67.5,
    "is_today": false
   },
   {
@@ -25723,7 +25740,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 67.2,
+   "age_hours": 67.8,
    "is_today": false
   },
   {
@@ -25813,7 +25830,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 67.3,
+   "age_hours": 67.9,
    "is_today": false
   },
   {
@@ -25902,7 +25919,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 67.8,
+   "age_hours": 68.4,
    "is_today": false
   },
   {
@@ -25993,7 +26010,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 68.0,
+   "age_hours": 68.6,
    "is_today": false
   },
   {
@@ -26086,7 +26103,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 69.6,
+   "age_hours": 70.2,
    "is_today": false
   },
   {
@@ -26179,7 +26196,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-24",
-   "age_hours": 69.8,
+   "age_hours": 70.3,
    "is_today": false
   },
   {
@@ -26274,7 +26291,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-23",
-   "age_hours": 89.9,
+   "age_hours": 90.4,
    "is_today": false
   },
   {
@@ -26361,7 +26378,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-23",
-   "age_hours": 90.1,
+   "age_hours": 90.7,
    "is_today": false
   },
   {
@@ -26451,7 +26468,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-23",
-   "age_hours": 90.5,
+   "age_hours": 91.1,
    "is_today": false
   },
   {
@@ -26540,7 +26557,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-23",
-   "age_hours": 90.6,
+   "age_hours": 91.1,
    "is_today": false
   },
   {
@@ -26635,7 +26652,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-23",
-   "age_hours": 90.8,
+   "age_hours": 91.3,
    "is_today": false
   },
   {
@@ -26722,7 +26739,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-23",
-   "age_hours": 91.3,
+   "age_hours": 91.9,
    "is_today": false
   },
   {
@@ -26811,7 +26828,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-23",
-   "age_hours": 91.8,
+   "age_hours": 92.4,
    "is_today": false
   },
   {
@@ -26900,7 +26917,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-23",
-   "age_hours": 91.9,
+   "age_hours": 92.5,
    "is_today": false
   },
   {
@@ -26993,7 +27010,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-23",
-   "age_hours": 92.2,
+   "age_hours": 92.7,
    "is_today": false
   },
   {
@@ -27082,7 +27099,7 @@
    "brief_origin": "template",
    "analysis_note_ar": "تحليل آلي إحصائي مبني على معلومات متاحة علناً",
    "day_local": "2026-12-23",
-   "age_hours": 92.7,
+   "age_hours": 93.3,
    "is_today": false
   }
  ]
